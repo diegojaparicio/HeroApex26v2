@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grupo APEX Americas — Hero MotoCorp Distribution Proposal</title>
+<meta name="claude:search" content="Slide deck in Spanish pitching a Hero MotoCorp motorcycle distribution mandate for Venezuela. Click through slides with arrows after entering a password. Navy, editorial look with charts, tables and org chart; a business presentation or pitch deck.">
+
+<style>
+  h1,h2,h3,h4{font-family:'Chakra Petch',sans-serif;} body{font-family:'Manrope',sans-serif;} .tag,.mk-src,.mk-lbl{font-family:'Space Mono',monospace;}
+
+@font-face{font-family:'Chakra Petch';font-weight:500;font-style:normal;font-display:swap;src:url('assets/fonts/cp-500.woff2') format('woff2');}
+@font-face{font-family:'Chakra Petch';font-weight:600;font-style:normal;font-display:swap;src:url('assets/fonts/cp-600.woff2') format('woff2');}
+@font-face{font-family:'Chakra Petch';font-weight:700;font-style:normal;font-display:swap;src:url('assets/fonts/cp-700.woff2') format('woff2');}
+@font-face{font-family:'Manrope';font-weight:400;font-style:normal;font-display:swap;src:url('assets/fonts/mr-400.woff2') format('woff2');}
+@font-face{font-family:'Manrope';font-weight:500;font-style:normal;font-display:swap;src:url('assets/fonts/mr-500.woff2') format('woff2');}
+@font-face{font-family:'Manrope';font-weight:600;font-style:normal;font-display:swap;src:url('assets/fonts/mr-600.woff2') format('woff2');}
+@font-face{font-family:'Manrope';font-weight:700;font-style:normal;font-display:swap;src:url('assets/fonts/mr-700.woff2') format('woff2');}
+@font-face{font-family:'Space Mono';font-weight:400;font-style:normal;font-display:swap;src:url('assets/fonts/sm-400.woff2') format('woff2');}
+@font-face{font-family:'Space Mono';font-weight:700;font-style:normal;font-display:swap;src:url('assets/fonts/sm-700.woff2') format('woff2');}
+
+  :root {
+    --navy:#0D1E3A; --navy-mid:#1A3057; --navy-light:#2A4A7F;
+    --navy-pale:#EAF0F8; --grey-dark:#2B2B2B; --grey-mid:#5A5A5A;
+    --grey-soft:#8A8A8A; --grey-light:#C8CDD6; --grey-pale:#F0F2F5;
+    --grey-rule:#DDE1E8; --white:#FFFFFF; --page-bg:#F6F7F9;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:#2A2A2A;font-family:'Manrope',sans-serif;color:var(--grey-dark);overflow:hidden;}
+
+  #controls{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;z-index:9999;background:rgba(0,0,0,.7);padding:7px 18px;border-radius:40px;backdrop-filter:blur(8px);}
+  #controls button{background:none;border:1px solid rgba(255,255,255,.25);color:white;padding:5px 16px;border-radius:20px;cursor:pointer;font-family:'Manrope',sans-serif;font-size:12px;transition:all .2s;}
+  #controls button:hover{background:var(--navy);border-color:var(--navy);}
+  #slide-counter{color:rgba(255,255,255,.4);font-size:11px;font-family:'Space Mono',monospace;min-width:46px;text-align:center;}
+
+  #viewport{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;}
+  #slides-wrapper{width:1280px;height:720px;position:relative;transform-origin:center center;}
+  .slide{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .4s ease;overflow:hidden;background:var(--white);}
+  .slide.active{opacity:1;pointer-events:all;}
+  .slide-inner{width:100%;height:100%;display:flex;flex-direction:column;position:relative;}
+
+  .tag{display:inline-block;font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;padding:4px 10px;border-radius:2px;}
+  .tag-navy{background:var(--navy);color:var(--white);}
+  .tag-ghost{border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.5);background:transparent;}
+
+  .pg{position:absolute;bottom:18px;right:52px;font-family:'Space Mono',monospace;font-size:9px;color:var(--grey-light);letter-spacing:.1em;}
+
+  .navy-bar{background:var(--navy);padding:20px 56px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;}
+  .navy-bar h2{font-family:'Chakra Petch',sans-serif;font-size:25px;font-weight:600;color:var(--white);}
+
+  /* ── S1 COVER ── */
+  #s1{background:var(--white);}
+  #s1 .left{position:absolute;left:0;top:0;bottom:0;width:500px;background:var(--navy);display:flex;flex-direction:column;justify-content:center;padding:60px 56px;}
+  #s1 h1{font-family:'Chakra Petch',sans-serif;font-size:60px;font-weight:700;color:white;line-height:1.02;letter-spacing:-.5px;margin-bottom:14px;}
+  #s1 h1 em{color:var(--grey-light);font-style:normal;}
+  #s1 .sub{font-size:13px;color:rgba(255,255,255,.45);font-weight:300;letter-spacing:.07em;margin-bottom:44px;line-height:1.6;}
+  #s1 .meta{display:flex;flex-direction:column;gap:10px;}
+  #s1 .mi label{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.2em;color:rgba(255,255,255,.28);text-transform:uppercase;display:block;margin-bottom:3px;}
+  #s1 .mi span{font-size:12px;color:rgba(255,255,255,.6);}
+  #s1 .right{position:absolute;right:0;top:0;bottom:0;left:500px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:0;padding:52px 48px;background:var(--page-bg);}
+  #s1 .logo-center{display:flex;align-items:center;justify-content:center;width:100%;height:100%;}
+
+  /* ── S2 AGENDA ── */
+  #s2{background:var(--page-bg);}
+  #s2 .left{position:absolute;left:0;top:0;bottom:0;width:280px;background:var(--navy);padding:48px 38px;display:flex;flex-direction:column;justify-content:center;}
+  #s2 .left h2{font-family:'Chakra Petch',sans-serif;font-size:32px;color:white;font-weight:600;line-height:1.15;margin-bottom:10px;margin-top:20px;}
+  #s2 .left p{font-size:11px;color:rgba(255,255,255,.38);line-height:1.7;}
+  #s2 .right{position:absolute;left:280px;top:0;right:0;bottom:0;padding:40px 52px;display:flex;flex-direction:column;justify-content:center;gap:5px;}
+  .ai{display:flex;align-items:center;gap:14px;padding:8px 14px;border-radius:4px;background:var(--white);border:1px solid var(--grey-rule);transition:border-color .2s;}
+  .ai:hover{border-color:var(--navy);}
+  .ai .an{font-family:'Space Mono',monospace;font-size:11px;color:var(--navy);min-width:20px;font-weight:500;}
+  .ai .as{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.14em;color:var(--grey-light);text-transform:uppercase;min-width:52px;}
+  .ai .at{font-size:13px;font-weight:500;color:var(--grey-dark);flex:1;}
+  .ai .aico{width:26px;height:26px;border-radius:50%;background:var(--navy-pale);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .ico{width:13px;height:13px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+
+  /* ── S3 ESTRUCTURA ── */
+  #s3{background:var(--page-bg);}
+  #s3 .body{flex:1;padding:22px 52px 18px;display:flex;flex-direction:column;align-items:center;gap:0;}
+  .oc-apex{background:var(--navy);color:white;padding:11px 48px;border-radius:5px;text-align:center;}
+  .oc-apex .oct{font-family:'Chakra Petch',sans-serif;font-size:20px;font-weight:700;letter-spacing:.04em;}
+  .oc-apex .ocs{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.15em;opacity:.5;text-transform:uppercase;margin-top:2px;}
+  .oc-vl{width:2px;height:16px;background:var(--grey-light);}
+  .oc-vl2{width:2px;height:14px;background:var(--grey-light);}
+  .oc-vl3{width:2px;height:10px;background:var(--grey-light);}
+  .oc3t{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;width:100%;}
+  .oc3t:before{content:"";position:absolute;top:0;left:16.66%;right:16.66%;height:2px;background:var(--grey-light);}
+  .oc3c{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding-top:24px;}
+  .oc3c:before{content:"";position:absolute;top:0;left:50%;width:2px;height:24px;margin-left:-1px;background:var(--grey-light);}
+  .oc3c .oc-node{width:100%;max-width:300px;padding:14px 18px;} .oc3c .oct{font-size:28px;} .oc3c .ocs{font-size:9px;}
+  .oc3c .oc-pills{max-width:100%;gap:5px;} .oc3c .ocp{font-size:9.5px;padding:3px 8px;}
+  .oc3c .osb{width:100%;margin-top:8px;padding:16px 18px 18px;} .oc3c .osb .osl{font-size:9.5px;margin-bottom:7px;} .oc3c .osb p{font-size:12.5px;line-height:1.6;}
+  .oc-node.bk{background:var(--navy-pale);border-top:3px solid var(--navy-light);}
+  .oc-hbar{position:relative;width:860px;display:flex;justify-content:space-between;align-items:flex-start;}
+  .oc-hbar::before{content:"";position:absolute;top:0;left:100px;right:100px;height:2px;background:var(--grey-light);}
+  .oc-branch{display:flex;flex-direction:column;align-items:center;width:400px;}
+  .oc-node{border-radius:5px;text-align:center;padding:10px 18px;width:220px;border:1px solid var(--grey-rule);}
+  .oc-node.mag{background:var(--navy-pale);border-top:3px solid var(--navy);}
+  .oc-node.apamo{background:var(--white);border-top:3px solid var(--navy-mid);}
+  .oc-node .oct{font-family:'Chakra Petch',sans-serif;font-size:18px;font-weight:700;color:var(--navy);}
+  .oc-node .ocs{font-family:'Space Mono',monospace;font-size:7.5px;letter-spacing:.11em;color:var(--grey-soft);text-transform:uppercase;margin-top:2px;}
+  .oc-pills{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;max-width:380px;}
+  .ocp{font-size:8.5px;font-family:'Space Mono',monospace;padding:2px 7px;border-radius:2px;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--grey-rule);color:var(--grey-mid);background:var(--white);}
+  .ocp.n{border-color:rgba(13,30,58,.2);color:var(--navy);background:rgba(13,30,58,.04);}
+  .oc-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;width:100%;margin-top:14px;}
+  .osb{background:var(--white);border:1px solid var(--grey-rule);border-radius:5px;padding:10px 13px;}
+  .osb .osl{font-family:'Space Mono',monospace;font-size:7.5px;letter-spacing:.14em;color:var(--navy);text-transform:uppercase;margin-bottom:4px;}
+  .osb p{font-size:10.5px;color:var(--grey-mid);line-height:1.55;}
+
+  /* ── S4 FORTALEZAS ── */
+  #s4{background:var(--page-bg);}
+  #s4 .cards{flex:1;padding:14px 52px 24px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:11px;}
+  .fc{background:var(--white);border:1px solid var(--grey-rule);border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;border-top:3px solid var(--grey-rule);position:relative;transition:border-top-color .2s;}
+  .fc:hover{border-top-color:var(--navy);}
+  .fc.feat{background:var(--navy);border:none;border-top:3px solid var(--navy-light);}
+  .fc .fn{position:absolute;top:11px;right:14px;font-family:'Space Mono',monospace;font-size:10px;color:var(--grey-light);}
+  .fc.feat .fn{color:rgba(255,255,255,.2);}
+  .fc .fi{width:24px;height:24px;border:1px solid var(--grey-rule);border-radius:4px;display:flex;align-items:center;justify-content:center;margin-bottom:9px;}
+  .fc.feat .fi{border-color:rgba(255,255,255,.2);}
+  .fc h3{font-size:12px;font-weight:600;color:var(--grey-dark);margin-bottom:5px;line-height:1.3;}
+  .fc.feat h3{color:white;}
+  .fc p{font-size:10px;color:var(--grey-mid);line-height:1.58;flex:1;}
+  .fc.feat p{color:rgba(255,255,255,.55);}
+  .fc .fm{margin-top:8px;font-family:'Space Mono',monospace;font-size:8px;color:var(--navy);border-top:1px solid var(--grey-rule);padding-top:6px;letter-spacing:.03em;}
+  .fc.feat .fm{color:rgba(255,255,255,.4);border-top-color:rgba(255,255,255,.12);}
+  .iw{width:12px;height:12px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+  .fc.feat .iw{stroke:rgba(255,255,255,.65);}
+
+  /* ── S5 INFRAESTRUCTURA ── */
+  #s5{background:var(--page-bg);}
+  #s5 .body{flex:1;display:grid;grid-template-columns:1fr 1fr;}
+  .loc-panel{padding:18px 28px 18px 52px;border-right:1px solid var(--grey-rule);}
+  .loc-panel h3{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.18em;color:var(--navy);text-transform:uppercase;margin-bottom:10px;}
+  .li{display:flex;align-items:center;gap:9px;padding:6px 0;border-bottom:1px solid var(--grey-rule);}
+  .li:last-child{border-bottom:none;}
+  .ld{width:6px;height:6px;border-radius:50%;background:var(--navy);flex-shrink:0;}
+  .ln{font-size:12px;font-weight:500;color:var(--grey-dark);flex:1;}
+  .lr{font-size:9px;color:var(--grey-soft);font-family:'Space Mono',monospace;}
+  .lb{font-size:8px;font-family:'Space Mono',monospace;padding:2px 7px;border-radius:2px;text-transform:uppercase;letter-spacing:.07em;background:var(--navy-pale);color:var(--navy);}
+  .exp-panel{padding:18px 32px 18px 24px;display:flex;flex-direction:column;gap:8px;}
+  .exp-panel h3{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.18em;color:var(--navy);text-transform:uppercase;margin-bottom:3px;}
+  .ep{background:var(--white);border:1px solid var(--grey-rule);border-radius:5px;padding:10px 13px;display:flex;gap:11px;align-items:flex-start;}
+  .epn{font-family:'Chakra Petch',sans-serif;font-size:26px;font-weight:700;color:var(--navy);line-height:1;min-width:22px;}
+  .epb h4{font-size:11.5px;font-weight:600;color:var(--grey-dark);margin-bottom:2px;}
+  .epb p{font-size:9.5px;color:var(--grey-mid);line-height:1.5;}
+  .epb .ept{font-family:'Space Mono',monospace;font-size:8.5px;color:var(--navy);margin-top:3px;}
+  .nss{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:2px;}
+  .ns{background:var(--white);border:1px solid var(--grey-rule);border-radius:4px;padding:9px;text-align:center;}
+  .ns .nn{font-family:'Chakra Petch',sans-serif;font-size:24px;font-weight:700;color:var(--navy);line-height:1;}
+  .ns .nl{font-family:'Space Mono',monospace;font-size:8px;color:var(--grey-light);text-transform:uppercase;letter-spacing:.1em;margin-top:2px;}
+
+  /* ── S6 ESTRATEGIA ── */
+  #s6{background:var(--page-bg);}
+  #s6 .body{flex:1;padding:14px 52px 24px;display:grid;grid-template-columns:1.1fr .9fr;gap:15px;}
+  .sc{display:flex;flex-direction:column;gap:8px;}
+  .cl{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey-soft);margin-bottom:1px;}
+  .sb{background:var(--white);border:1px solid var(--grey-rule);border-radius:5px;padding:12px 14px;position:relative;border-left:3px solid var(--navy);}
+  .sb .sbt{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.13em;color:var(--navy);text-transform:uppercase;margin-bottom:3px;display:block;}
+  .sb h4{font-size:11.5px;font-weight:600;color:var(--grey-dark);margin-bottom:3px;line-height:1.3;}
+  .sb p{font-size:10px;color:var(--grey-mid);line-height:1.55;}
+  .fn-col{display:flex;flex-direction:column;gap:0;}
+  .fnr{display:flex;align-items:center;gap:10px;padding:8px 12px;background:var(--white);border:1px solid var(--grey-rule);border-bottom:none;}
+  .fnr:first-child{border-radius:5px 5px 0 0;}
+  .fnr:last-child{border-radius:0 0 5px 5px;border-bottom:1px solid var(--grey-rule);}
+  .fnn{font-family:'Space Mono',monospace;font-size:13px;color:var(--navy);min-width:20px;font-weight:500;}
+  .fnl{font-size:11px;color:var(--grey-dark);font-weight:500;flex:1;}
+  .fno{font-size:9px;color:var(--grey-soft);font-family:'Space Mono',monospace;}
+  .chg{display:grid;grid-template-columns:1fr 1fr;gap:6px;}
+  .chc{background:var(--white);border:1px solid var(--grey-rule);border-radius:4px;padding:9px 11px;}
+  .chc .chl{font-size:11px;font-weight:500;color:var(--grey-dark);}
+  .chc .chn{font-size:9px;color:var(--grey-soft);margin-top:2px;font-family:'Space Mono',monospace;}
+  .ic2{width:12px;height:12px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+
+  /* ── S7 CLOSE ── */
+  #s7{background:var(--white);}
+  #s7 .left{position:absolute;left:0;top:0;bottom:0;width:480px;background:var(--navy);display:flex;flex-direction:column;justify-content:center;padding:60px 52px;}
+  #s7 h2{font-family:'Chakra Petch',sans-serif;font-size:48px;color:white;font-weight:700;line-height:1.06;margin-bottom:14px;}
+  #s7 h2 em{color:var(--grey-light);font-style:normal;}
+  #s7 .left p{font-size:12px;color:rgba(255,255,255,.42);line-height:1.75;}
+  #s7 .right{position:absolute;left:480px;top:0;right:0;bottom:0;background:var(--page-bg);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:48px 44px;}
+  #s7 .right p{font-size:12px;color:var(--grey-dark);line-height:1.7;text-align:center;margin-bottom:8px;}
+  .srow{display:flex;gap:0;border:1px solid var(--grey-rule);border-radius:6px;overflow:hidden;width:100%;}
+  .sbox{flex:1;padding:16px 10px;text-align:center;border-right:1px solid var(--grey-rule);background:var(--white);}
+  .sbox:last-child{border-right:none;}
+  .sbox .sbn{font-family:'Chakra Petch',sans-serif;font-size:38px;font-weight:700;color:var(--navy);line-height:1;}
+  .sbox .sbn em{color:var(--grey-soft);font-style:normal;font-size:22px;}
+  .sbox label{font-family:'Space Mono',monospace;font-size:7.5px;letter-spacing:.15em;color:var(--grey-soft);text-transform:uppercase;display:block;margin-top:4px;}
+  #s7 .bottom{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font-family:'Space Mono',monospace;font-size:9px;color:var(--grey-light);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;}
+
+  /* ── MERCADO · PARTE 2 ── */
+  .ai[data-go]{cursor:pointer;}
+  .mk-src{font-size:10px;color:rgba(255,255,255,.4);text-align:right;max-width:250px;line-height:1.5;}
+  .mk-body{flex:1;min-height:0;padding:16px 52px 40px;display:grid;gap:14px;}
+  .mk-card{background:var(--white);border:1px solid var(--grey-rule);border-radius:6px;padding:14px 16px;}
+  .mk-lbl{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);margin-bottom:8px;}
+  .mk-h{font-family:'Chakra Petch',sans-serif;font-size:22px;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:12px;}
+  .mk-note{font-size:9px;color:var(--grey-soft);line-height:1.5;margin-top:8px;}
+  .mk-kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;}
+  .mk-kpi{background:var(--white);border:1px solid var(--grey-rule);border-left:3px solid var(--navy);border-radius:4px;padding:14px 14px;}
+  .mk-kpi .n{font-family:'Chakra Petch',sans-serif;font-size:38px;font-weight:700;color:var(--navy);line-height:1;}
+  .mk-kpi .l{font-size:10.5px;color:var(--grey-mid);margin-top:6px;line-height:1.4;}
+  .mk-callout{background:var(--navy);color:white;border-radius:6px;padding:16px 18px;}
+  .mk-callout .mk-lbl{font-family:'Space Mono',monospace;}
+  .mk-alert{background:#FBEFEE;border:1px solid #EBC4C0;border-radius:6px;padding:12px 14px;font-size:11px;line-height:1.55;color:#6B2A25;}
+  .mk-bar{display:grid;grid-template-columns:184px 1fr 92px 54px;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--grey-pale);}
+  .mk-bh{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey-soft);padding-bottom:6px;border-bottom:1px solid var(--grey-rule);}
+  .mk-bh span:nth-child(3){text-align:right;} .mk-bh span:nth-child(4){text-align:right;}
+  .mk-bn{font-size:12px;font-weight:600;color:var(--grey-dark);}
+  .mk-track{height:14px;background:var(--grey-pale);border-radius:2px;position:relative;}
+  .mk-fill{height:100%;background:var(--navy);border-radius:2px;}
+  .mk-bv{font-family:'Space Mono',monospace;font-size:11px;color:var(--navy);text-align:right;font-weight:500;}
+  .mk-bp{font-family:'Space Mono',monospace;font-size:11px;color:var(--grey-mid);text-align:right;}
+  .mk-hero{border-bottom:none;margin-top:4px;padding:10px 8px;background:#FBEFEE;border:1px dashed #D9251D;border-radius:4px;}
+  .mk-hero .mk-bn,.mk-hero .mk-bv{color:#B3261E;font-weight:700;}
+  .mk-empty{background:transparent;border:1px dashed #E3A29E;}
+  .mk-cap{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;color:var(--grey-mid);padding:7px 0;border-bottom:1px solid var(--grey-pale);}
+  .mk-cap:last-child{border-bottom:none;}
+  .mk-cap b{font-family:'Space Mono',monospace;font-size:11px;color:var(--navy);font-weight:500;}
+  .mk-ins{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .mk-ins .mk-card,.mk-comp .mk-card{border-top:3px solid var(--navy);padding:12px 14px;}
+  .mk-ins h4,.mk-comp h4{font-size:13px;font-weight:600;color:var(--grey-dark);margin-bottom:5px;line-height:1.3;}
+  .mk-ins p,.mk-comp p{font-size:10.5px;color:var(--grey-mid);line-height:1.55;}
+  .mk-comp{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;}
+  .mk-comp h4{font-size:11px;}
+  .mk-comp p{font-size:9.5px;}
+  .mk-tbl{width:100%;border-collapse:collapse;font-size:10.5px;}
+  .mk-tbl th{background:var(--navy);color:white;font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;text-align:left;padding:8px 10px;}
+  .mk-tbl td{padding:8px 10px;border-bottom:1px solid var(--grey-rule);color:var(--grey-mid);vertical-align:middle;line-height:1.4;}
+  .mk-tbl td:first-child{font-weight:600;color:var(--grey-dark);}
+  .mk-tbl tr.hero td{background:var(--navy-pale);color:var(--navy);font-weight:600;}
+  #m2 .mk-tbl{font-size:12px;}
+  #m2 .mk-tbl th{padding:10px 10px;}
+  #m2 .mk-tbl td{padding:9px 10px;} #m2 .lg{width:46px;height:22px;}
+  #m2 .mk-note{font-size:9.5px;margin-top:10px;}
+  .mk-tbl .g,.mk-tbl tr.hero td.g{color:#1E7B4B;font-weight:600;}
+  .mk-tbl .r{color:#B3261E;font-weight:600;}
+  .mk-step{display:flex;gap:11px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--grey-pale);}
+  .mk-step:last-of-type{border-bottom:none;}
+  .mk-step .sn{font-family:'Space Mono',monospace;font-size:11px;font-weight:500;color:white;background:var(--navy);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+  .mk-step .st{font-size:11.5px;font-weight:600;color:var(--grey-dark);}
+  .mk-step .sd{font-size:10px;color:var(--grey-mid);line-height:1.45;margin-top:1px;}
+
+
+
+
+
+  .st-body{flex:1;min-height:0;padding:18px 52px 44px;display:flex;flex-direction:column;gap:16px;}
+  .st-r1{display:grid;grid-template-columns:1.1fr 1.1fr .8fr;gap:14px;flex:1;}
+  .st-card{background:var(--white);border:1px solid var(--grey-rule);border-radius:6px;padding:14px 18px;}
+  .st-big{font-family:'Chakra Petch',sans-serif;font-size:46px;font-weight:700;color:var(--navy);line-height:1;}
+  .st-sub{font-size:11px;color:var(--grey-mid);margin:2px 0 10px;}
+  .gw-r{display:grid;grid-template-columns:70px 1fr 34px;gap:8px;align-items:center;padding:6px 0;font-size:12.5px;color:var(--grey-mid);}
+  .gw-r b{font-weight:600;color:var(--grey-dark);} .gw-r .t{height:11px;background:var(--grey-pale);border-radius:2px;} .gw-r .t div{height:100%;background:#9AA9C4;border-radius:2px;}
+  .gw-r span:last-child{font-family:'Space Mono',monospace;text-align:right;font-size:11px;}
+  .gw-r.h b{color:#1E7B4B;} .gw-r.h .t div{background:#1E7B4B;} .gw-r.h span:last-child{color:#1E7B4B;font-weight:700;}
+  .st-stack{display:flex;height:64px;border-radius:3px;overflow:hidden;margin:8px 0 12px;}
+  .st-stack div{display:flex;align-items:center;justify-content:center;color:white;font-family:'Space Mono',monospace;font-size:13px;font-weight:600;}
+  .st-lg{display:grid;grid-template-columns:1fr 1fr;gap:12px 12px;font-size:13px;color:var(--grey-dark);}
+  .st-lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:7px;}
+  .st-chips{display:flex;gap:8px;margin-top:22px;} .st-chips span{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:var(--navy-pale);border-radius:3px;padding:5px 9px;}
+  .st-col{display:flex;flex-direction:column;gap:14px;} .st-col .st-card{flex:1;display:flex;flex-direction:column;justify-content:center;}
+  .st-t{font-family:'Chakra Petch',sans-serif;font-size:32px;font-weight:700;color:var(--navy);line-height:1.05;}
+  .st-fin{display:flex;align-items:center;gap:10px;font-family:'Chakra Petch',sans-serif;font-size:26px;font-weight:700;color:var(--navy);} .st-fin em{font-style:normal;color:#1E7B4B;font-size:22px;}
+  .st-spec{display:grid;grid-template-columns:1fr 1.1fr 1fr;align-items:center;gap:0;position:relative;text-align:center;}
+  .st-spec:before{content:"";position:absolute;left:8%;right:8%;top:50%;height:2px;background:var(--grey-rule);z-index:0;}
+  .st-spec div{position:relative;z-index:1;} .st-spec .n{display:inline-block;background:var(--white);border:1px solid var(--grey-rule);border-radius:20px;padding:10px 22px;font-size:13px;font-weight:600;color:var(--grey-mid);}
+  .st-spec .n.hero{background:#1E7B4B;border-color:#1E7B4B;color:white;font-size:15px;padding:10px 24px;}
+  .st-spec small{display:block;font-size:10px;color:var(--grey-soft);margin-top:5px;background:var(--bg,#fff);}
+  .st-r2{flex:.55;display:grid;grid-template-columns:1.15fr 1fr;gap:14px;} .st-r2 .st-card{display:flex;flex-direction:column;justify-content:center;} .st-inv{border-left:3px solid #1E7B4B;}
+  .st-seq{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+  .st-step{background:var(--navy);color:white;border-radius:5px;padding:20px 18px;display:flex;gap:12px;align-items:center;}
+  .st-step .n{font-family:'Chakra Petch',sans-serif;font-size:34px;font-weight:700;color:rgba(255,255,255,.35);line-height:1;}
+  .st-step b{font-size:12.5px;font-weight:600;line-height:1.3;display:block;} .st-step span{font-size:10px;color:rgba(255,255,255,.6);display:block;margin-top:2px;}
+  .lg-bera{background-image:url(assets/img_8bd97ba008.png);}
+  .lg-ek{background-image:url(assets/img_07fc17677f.png);}
+  .lg-toro{background-image:url(assets/img_ce2db484e3.png);}
+  .lg-ava{background-image:url(assets/img_d017d89f5b.png);}
+  .lg-escuda{background-image:url(assets/img_12b5f0cc2a.png);}
+  .lg-haojue{background-image:url(assets/img_2d19ad168d.png);}
+  .lg-honda{background-image:url(assets/img_honda.png);}
+  .lg-suzuki{background-image:url(assets/img_suzuki.png);}
+  .lg-tvs{background-image:url(assets/img_45bfb7aa55.png);}
+  .lg-yamaha{background-image:url(assets/img_714b056ff1.png);}
+  .lg-bajaj{background-image:url(assets/img_da7c804e70.png);}
+  .lg-avanza{background-image:url(assets/img_18ea879a33.png);}
+  .lg-hero{background-image:url(assets/img_fd630269ba.png);}
+  .lg{display:inline-block;width:54px;height:26px;background-repeat:no-repeat;background-position:center;background-size:contain;filter:grayscale(1) contrast(1.15);vertical-align:middle;margin-right:9px;flex:none;}
+  .lg.c{filter:none;}
+  .pf-tbl td{padding-top:22px !important;padding-bottom:22px !important;}
+  .pf-tbl td.pr{background:var(--navy);color:#fff;text-align:center;vertical-align:middle;padding:18px;border-bottom:none;}
+  .pf-tbl .prx{font-size:26px;font-weight:700;line-height:1.15;} .pf-tbl .prs{font-size:11.5px;color:rgba(255,255,255,.75);line-height:1.5;margin-top:14px;} .pf-tbl .prs b{color:#fff;}
+  .pf-tbl th.logo{background:#fff;color:var(--navy);border-bottom:2px solid var(--navy);font-size:9px;}
+  .pf-tbl th.logo .lg{width:64px;height:28px;margin-right:8px;}
+  .lg.w{background-color:#fff;border-radius:3px;padding:3px 5px;background-origin:content-box;box-sizing:content-box;width:34px;height:14px;margin-right:7px;}
+  .mk-bn,.bm-r .bn{display:flex;align-items:center;}
+  .lgx{display:inline-block;width:118px;height:46px;background-repeat:no-repeat;background-position:center;background-size:contain;}
+  .lgx.g{filter:grayscale(1) contrast(1.15);}
+  .bm-wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;}
+  .bm-hd,.bm-r{display:grid;grid-template-columns:176px 1fr 62px 66px 62px;align-items:center;gap:10px;}
+  .bm-hd{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey-soft);padding-bottom:6px;border-bottom:1px solid var(--grey-rule);}
+  .bm-hd span:nth-child(n+3){text-align:right;}
+  #s5 .ep{padding:12px 18px !important;} #s5 .ep h4{font-size:16px !important;} #s5 .ep p{font-size:13px !important;line-height:1.55 !important;} #s5 .ept{font-size:10.5px !important;margin-top:6px;} #s5 .nss .nn{font-size:34px !important;}
+  .bm-r{padding:6px 0;border-bottom:1px solid var(--grey-pale);}
+  .bm-r .bn{white-space:nowrap;font-size:13.5px;font-weight:600;color:var(--grey-dark);}
+  .bm-r .bt{height:13px;background:var(--grey-pale);border-radius:2px;} .bm-r .bt div{height:100%;background:#7C93B8;border-radius:2px;}
+  .bm-r .bp,.bm-r .bs,.bm-r .bm{font-family:'Space Mono',monospace;font-size:12.5px;text-align:right;color:var(--grey-mid);} .bm-r .bp{color:var(--navy);font-weight:600;}
+  .bm-r.bm-h .bn{color:#1E7B4B;font-weight:700;} .bm-r.bm-h .bt div{background:#1E7B4B;} .bm-r.bm-h .bp,.bm-r.bm-h .bs,.bm-r.bm-h .bm{color:#1E7B4B;font-weight:700;}
+  .bm-sep{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:#1E7B4B;margin:12px 0 2px;}
+  .bm-st{display:flex;height:34px;border-radius:3px;overflow:hidden;margin:4px 0 14px;}
+  .bm-st div{display:flex;align-items:center;justify-content:center;color:white;font-family:'Space Mono',monospace;font-size:11px;font-weight:600;}
+  .bm-yl{display:flex;justify-content:space-between;font-family:'Space Mono',monospace;font-size:9px;color:var(--grey-soft);letter-spacing:.08em;text-transform:uppercase;margin-top:6px;}
+  .bm-lg{display:flex;gap:12px;font-size:10.5px;color:var(--grey-mid);margin-bottom:6px;flex-wrap:wrap;} .bm-lg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;}
+  .sh-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  .sh-card{background:var(--white);border:1px solid var(--grey-rule);border-top:4px solid var(--navy);border-radius:6px;padding:34px 22px 30px;text-align:center;}
+  .sh-card.s2{border-top-color:#3A5A8C;} .sh-card.s3{border-top-color:#1E7B4B;}
+  .sh-card .slb{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--grey-soft);}
+  .sh-card .ms{font-family:'Chakra Petch',sans-serif;font-size:112px;font-weight:700;line-height:1;color:var(--navy);margin:14px 0 6px;}
+  .sh-card.s3 .ms{color:#1E7B4B;}
+  .sh-card .un{font-family:'Space Mono',monospace;font-size:38px;font-weight:600;color:var(--grey-dark);}
+  .sh-card .ul{font-size:11px;color:var(--grey-mid);margin-top:2px;}
+  .sh-card .mo{display:inline-block;margin-top:20px;background:var(--navy-pale);color:var(--navy);font-family:'Space Mono',monospace;font-size:15px;font-weight:600;border-radius:4px;padding:6px 14px;}
+  .sh-card .tk{height:10px;background:var(--grey-pale);border-radius:2px;margin:28px 0 8px;} .sh-card .tk div{height:100%;background:var(--navy);border-radius:2px;}
+  .sh-card.s2 .tk div{background:#3A5A8C;} .sh-card.s3 .tk div{background:#1E7B4B;}
+  .sh-card .eq{font-size:10.5px;color:var(--grey-mid);}
+  .sh-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--navy);color:white;border-radius:6px;margin-top:18px;}
+  .sh-strip div{padding:22px 24px;border-right:1px solid rgba(255,255,255,.12);} .sh-strip div:last-child{border-right:none;}
+  .sh-strip b{display:block;font-family:'Chakra Petch',sans-serif;font-size:38px;line-height:1.05;font-weight:700;}
+  .sh-strip span{font-size:11px;color:rgba(255,255,255,.7);line-height:1.45;display:block;margin-top:4px;}
+  .pl-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;}
+  .pl-pt{display:flex;gap:20px;align-items:flex-start;padding:30px 0;border-bottom:1px solid var(--grey-pale);}
+  .pl-pt:last-child{border-bottom:none;}
+  .pl-pt .n{font-family:'Chakra Petch',sans-serif;font-size:56px;font-weight:700;color:var(--navy);line-height:.9;min-width:34px;}
+  .pl-pt h4{font-size:19px;font-weight:700;color:var(--grey-dark);margin-bottom:3px;line-height:1.25;}
+  .pl-pt p{font-size:14px;color:var(--grey-mid);line-height:1.5;}
+  .pl-mix{display:flex;height:44px;border-radius:3px;overflow:hidden;margin:6px 0 8px;}
+  .pl-mix div{display:flex;align-items:center;justify-content:center;color:white;font-family:'Space Mono',monospace;font-size:11px;font-weight:600;}
+  .pl-lg{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;font-size:12.5px;color:var(--grey-mid);margin-bottom:6px;}
+  .pl-lg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;}
+  .pl-cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;}
+  .pl-cmp div{border:1px solid var(--grey-rule);border-radius:5px;padding:20px 12px;text-align:center;} .pl-cmp b{display:block;font-family:'Space Mono',monospace;font-size:24px;color:var(--navy);} .pl-cmp b.g{color:#1E7B4B;}
+  .pl-cmp span{font-size:10px;color:var(--grey-mid);line-height:1.4;display:block;margin-top:3px;}
+  .pf-tbl{width:100%;border-collapse:collapse;font-size:12.5px;}
+  .pf-tbl th{background:var(--navy);color:white;font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;text-align:left;padding:8px 10px;}
+  .pf-tbl th.cm{background:#4A5A75;} .pf-tbl th.tf{background:#B26A00;} .pf-tbl th.fn{background:#1E7B4B;}
+  .pf-tbl td{padding:16px 10px;border-bottom:1px solid var(--grey-rule);color:var(--grey-mid);vertical-align:middle;line-height:1.4;}
+  .pf-tbl td.hm{background:var(--navy-pale);color:var(--navy);}
+  .pf-tbl td.hm b{display:block;font-size:14.5px;font-weight:700;} .pf-tbl td.hm span{font-size:10px;color:var(--grey-mid);}
+  .pf-tbl td.cp b{color:var(--grey-dark);font-weight:600;} .pf-tbl td.cp i{font-style:normal;font-family:'Space Mono',monospace;font-size:10.5px;color:var(--grey-mid);display:block;}
+  .pf-tbl td.pb{font-family:'Space Mono',monospace;font-size:14px;color:var(--navy);font-weight:600;text-align:right;white-space:nowrap;}
+  .pf-tbl td.pt{font-family:'Space Mono',monospace;font-size:14px;color:#B26A00;font-weight:600;background:#FFF4E0;text-align:right;white-space:nowrap;}
+  .pf-tbl td.pf{font-family:'Space Mono',monospace;font-size:15px;color:#1E7B4B;font-weight:700;text-align:right;white-space:nowrap;background:#EAF5EE;}
+  .pf-tbl tr.y2 td{opacity:.8;} .pf-tbl td.nc{font-size:10.5px;color:var(--grey-soft);text-align:center;}
+  .pf-tag{display:inline-block;font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.1em;text-transform:uppercase;color:#B26A00;border:1px solid #B26A00;border-radius:2px;padding:1px 5px;margin-left:6px;}
+  .pf-alert{background:#FFF4E0;border:1px solid #E8C48A;border-radius:6px;padding:10px 14px;font-size:11px;line-height:1.55;color:#6B4300;margin-top:10px;}
+  
+
+  .cx-body{flex:1;min-height:0;padding:16px 52px 38px;display:flex;flex-direction:column;gap:14px;}
+  .cx-hl{font-family:'Chakra Petch',sans-serif;font-size:30px;font-weight:700;color:var(--navy);line-height:1.1;}
+  .cx-tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+  .cx-st{position:relative;background:var(--white);border:1px solid var(--grey-rule);border-top:3px solid var(--grey-light);border-radius:5px;padding:16px 20px;margin-left:12px;}
+  .cx-st:first-child{margin-left:0;}
+  .cx-st:not(:last-child):after{content:'→';position:absolute;right:-19px;top:50%;transform:translateY(-50%);font-size:16px;color:var(--grey-soft);z-index:2;}
+  .cx-st.hot{border-top-color:#fff;background:var(--navy);color:white;border-color:var(--navy);}
+  .cx-st .y{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey-soft);}
+  .cx-st.hot .y{color:rgba(255,255,255,.55);}
+  .cx-st h4{font-size:17px;font-weight:700;color:var(--navy);margin:4px 0 3px;line-height:1.25;}
+  .cx-st.hot h4{color:#fff;}
+  .cx-st p{font-size:12px;color:var(--grey-mid);line-height:1.45;padding-right:14px;}
+  .cx-st.hot p{color:rgba(255,255,255,.72);}
+  .tl{position:relative;display:grid;grid-template-columns:repeat(6,1fr);padding-top:6px;margin-bottom:26px;}
+  .tl:before{content:"";position:absolute;top:62px;left:0;right:0;height:4px;border-radius:2px;background:linear-gradient(90deg,#0D1E3A 0,#0D1E3A 14%,#B3261E 17%,#B3261E 63%,#1E7B4B 67%,#1E7B4B 100%);}
+  .tn{position:relative;padding-right:14px;}
+  .tn .yr{font-family:'Chakra Petch',sans-serif;font-size:21px;font-weight:700;height:36px;line-height:30px;}
+  .tn .dot{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#fff;border:3px solid;margin:0 0 12px;position:relative;z-index:2;box-sizing:border-box;} .tn .dot svg{width:20px;height:20px;}
+  .tn.hot .dot{background:#1E7B4B;color:#fff !important;}
+  .tn h4{font-size:17px;font-weight:700;color:var(--navy);margin-bottom:4px;line-height:1.25;}
+  .tn p{font-size:13.5px;line-height:1.55;color:var(--grey-mid);}
+  .tn.hot h4{color:#1E7B4B;}
+  .cx-k{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+  .cx-kc{display:flex;flex-direction:column;justify-content:center;background:var(--white);border:1px solid var(--grey-rule);border-top:4px solid var(--navy);border-radius:6px;padding:12px 18px 12px;}
+  .cx-kc .n{font-size:54px !important;font-family:'Chakra Petch',sans-serif;font-size:76px;font-weight:700;color:var(--navy);line-height:1;}
+  .cx-kc .n small{font-size:26px;font-weight:600;color:var(--grey-soft);}
+  .cx-kc .t{font-size:15px;font-weight:600;color:var(--grey-dark);margin-top:8px;line-height:1.3;}
+  .cx-kc .s{font-size:11px;color:var(--grey-soft);margin-top:4px;line-height:1.45;font-family:'Space Mono',monospace;}
+  .cx-strip{display:flex;gap:12px;}
+  .cx-pill{flex:1;display:flex;gap:10px;align-items:center;background:var(--navy-pale);border-radius:5px;padding:12px 16px;font-size:12.5px;color:var(--navy);line-height:1.4;}
+  .cx-pill b{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;}
+  .cx-pill.warn{background:#FFF4E0;color:#7A4A00;}
+  .cx-2{flex:1;min-height:0;display:grid;grid-template-columns:.95fr 1.05fr;gap:14px;}
+  .cx-card{background:var(--white);border:1px solid var(--grey-rule);border-radius:6px;padding:16px 20px;display:flex;flex-direction:column;}
+  .cx-ch{flex:1;display:flex;align-items:flex-end;justify-content:space-around;gap:14px;padding-top:26px;min-height:0;}
+  .cx-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;flex:1;}
+  .cx-bw{width:100%;max-width:74px;display:flex;flex-direction:column;justify-content:flex-end;}
+  .cx-bar{background:var(--navy);border-radius:3px 3px 0 0;width:100%;}
+  .cx-bar.proj{background:repeating-linear-gradient(45deg,#9AA9C4,#9AA9C4 4px,#C9D2E3 4px,#C9D2E3 8px);}
+  .cx-bar.lo{background:#B3261E;}
+  .cx-v{font-family:'Space Mono',monospace;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:4px;white-space:nowrap;}
+  .cx-yr{font-family:'Space Mono',monospace;font-size:10px;color:var(--grey-soft);margin-top:6px;white-space:nowrap;}
+  .cx-g{font-family:'Chakra Petch',sans-serif;font-size:22px;font-weight:700;color:#1E7B4B;line-height:1;margin-bottom:3px;}
+  .cx-grp{flex:1;display:flex;flex-direction:column;justify-content:center;padding:6px 0;border-bottom:1px solid var(--grey-pale);}
+  .cx-grp:last-of-type{border-bottom:none;}
+  .cx-grp .gt{font-family:'Space Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);margin-bottom:5px;}
+  .cx-ch2{display:flex;flex-wrap:wrap;gap:8px;}
+  .cx-ch2 span{font-size:13.5px;color:var(--grey-dark);background:var(--grey-pale);border-radius:4px;padding:6px 11px;line-height:1.3;}
+  .cx-ch2 span b{font-weight:700;color:var(--navy);}
+  .cx-s3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .cx-s3>div{background:var(--navy);color:#fff;border-radius:6px;padding:12px 20px;display:flex;align-items:center;gap:16px;}
+  .cx-s3 b{font-family:'Chakra Petch',sans-serif;font-size:38px;font-weight:700;line-height:1;} .cx-s3 span{font-size:12px;color:rgba(255,255,255,.78);line-height:1.4;}
+  .mp-g{flex:1;min-height:0;display:grid;grid-template-columns:.9fr 1.1fr;gap:14px;}
+  .mp-l{align-items:center;} .mp-pie{flex:1;display:flex;align-items:center;justify-content:center;}
+  .mp-d{width:300px;height:300px;border-radius:50%;background:conic-gradient(#0D1E3A 0 29%,#3A5A8C 29% 54%,#7C93B8 54% 75%,#B26A00 75% 92%,#1E7B4B 92% 100%);display:flex;align-items:center;justify-content:center;}
+  .mp-c{width:170px;height:170px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+  .mp-c b{font-family:'Chakra Petch',sans-serif;font-size:44px;font-weight:700;color:var(--navy);line-height:1;} .mp-c span{font-size:11px;color:var(--grey-soft);margin-top:5px;line-height:1.35;}
+  .mp-r{justify-content:center;gap:4px;}
+  .mp-h,.mp-row{display:grid;grid-template-columns:14px 62px 1fr 110px 110px;align-items:center;gap:10px;}
+  .mp-h{grid-template-columns:1fr 110px 110px;padding:0 0 8px 86px;font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-soft);}
+  .mp-row{padding:13px 0;border-top:1px solid var(--grey-pale);} .mp-row i{width:14px;height:14px;border-radius:3px;display:block;}
+  .mp-row b{font-size:16px;color:var(--navy);} .mp-row em{font-style:normal;font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:22px;color:var(--navy);} .mp-row u{text-decoration:none;font-size:14px;color:var(--grey-dark);} .mp-row s{text-decoration:none;font-size:12px;color:var(--grey-mid);}
+  .mp-n{opacity:.7;} .mp-n em{font-size:15px;color:var(--grey-soft);}
+  .cx-call{background:var(--navy);color:#fff;border-radius:6px;padding:13px 20px;display:flex;gap:18px;align-items:center;}
+  .cx-call .big{font-family:'Chakra Petch',sans-serif;font-size:24px;font-weight:700;line-height:1.15;flex:1;}
+  .cx-call .sm{font-size:10.5px;color:rgba(255,255,255,.7);line-height:1.5;max-width:340px;}
+  .mk-trend{grid-column:1/-1;}
+  .mk-trend .mk-lbl{margin-bottom:8px;}
+  .mk-tr{display:flex;align-items:flex-end;justify-content:center;gap:14px;}
+  .mk-tr .b{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:84px;}
+  .mk-tr .bar{width:54px;background:var(--navy);border-radius:2px 2px 0 0;}
+  .mk-tr .bar.dn{background:#B3261E;}
+  .mk-tr .v{font-family:'Space Mono',monospace;font-size:11px;color:var(--navy);font-weight:500;}
+  .mk-tr .y{font-family:'Space Mono',monospace;font-size:9px;color:var(--grey-soft);}
+  .mk-tr .d{font-family:'Chakra Petch',sans-serif;font-size:26px;font-weight:700;line-height:1;padding-bottom:18px;color:#1E7B4B;min-width:64px;text-align:center;}
+  .mk-tr .d.dn{color:#B3261E;}
+  .mk-tr.mk-tr4{gap:4px;} .mk-tr.mk-tr4 .b{min-width:58px;} .mk-tr.mk-tr4 .bar{width:38px;} .mk-tr.mk-tr4 .v{font-size:10px;} .mk-tr.mk-tr4 .y{font-size:8px;white-space:nowrap;} .mk-tr.mk-tr4 .d{font-size:16px;min-width:0;width:44px;}
+  #m1 .mk-kpi:not(.mk-trend){padding:8px 14px;}
+  #m1 .mk-kpi:not(.mk-trend) .n{font-size:30px;}
+  #m1 .mk-kpi:not(.mk-trend) .l{margin-top:3px;}
+  #m1 .mk-callout{padding:12px 18px;}
+  #m1 .mk-cap{padding:4px 0;}
+
+  .fn-body{flex:1;display:flex;padding:18px 40px 4px;gap:0;min-height:0;}
+  .fn-half{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 30px;}
+  .fn-div{width:2px;background:var(--grey-pale);margin:10px 0;}
+  .fn-top{height:50px;display:flex;align-items:center;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey-soft);}
+  .fn-vis{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;}
+  .fn-name{display:flex;align-items:center;gap:14px;margin-top:8px;} .fn-name b{font-family:'Chakra Petch',sans-serif;font-size:40px;font-weight:700;letter-spacing:.08em;color:var(--navy);}
+  .fn-p{font-size:15px;line-height:1.55;color:var(--grey-dark);max-width:440px;margin:8px 0 14px;}
+  .fn-note{padding:0 52px 8px;position:absolute;left:0;bottom:2px;font-size:10px;color:var(--grey-soft);}
+  .ph{width:214px;height:372px;border:6px solid #14161A;border-radius:30px;background:#F1EFE9;position:relative;padding:12px 12px 12px;display:flex;flex-direction:column;gap:7px;box-shadow:0 14px 30px rgba(13,30,58,.22);}
+  .ph-n{position:absolute;top:5px;left:50%;width:50px;height:7px;margin-left:-25px;background:#14161A;border-radius:6px;}
+  .ph-s{display:flex;justify-content:space-between;font-family:'Space Mono',monospace;font-size:7px;font-weight:700;margin-top:6px;color:#14161A;}
+  .ph-h{display:flex;justify-content:space-between;align-items:center;} .ph-h em{font-style:normal;font-family:'Space Mono',monospace;font-size:6px;letter-spacing:.08em;color:#14161A;}
+  .ph-l{font-family:'Space Mono',monospace;font-size:6px;letter-spacing:.1em;text-transform:uppercase;opacity:.75;text-align:left;}
+  .ph-c{background:linear-gradient(160deg,#fff 0%,#ECE8DE 100%);border:1px solid #DAD6CC;border-radius:6px;padding:9px 10px;color:#14161A;text-align:left;display:flex;flex-direction:column;gap:4px;}
+  .ph-top{display:flex;align-items:center;justify-content:space-between;} .ph-top b{display:block;font-family:'Chakra Petch',sans-serif;font-size:16px;text-align:right;color:#17382B;} .ph-top .ph-l{text-align:right;}
+  .ph-img{height:96px;background:radial-gradient(circle at 55% 55%,rgba(217,48,42,.22) 0 34%,transparent 36%),url(assets/img_hunk.png) center/contain no-repeat;}
+  .ph-ck{display:flex;gap:3px;margin-top:5px;} .ph-ck i{font-style:normal;width:16px;height:16px;border-radius:50%;background:#1E7B4B;color:#fff;font-size:10px;line-height:16px;text-align:center;font-weight:700;}
+  .ph-w{font-family:'Space Mono',monospace;font-size:6.5px;letter-spacing:.04em;color:#555;text-align:center;}
+  .ph-bar{height:5px;background:#D8D3C7;} .ph-bar u{display:block;width:33%;height:100%;background:#D9302A;}
+  .ph-t{display:grid;grid-template-columns:1fr 1fr;gap:6px;} .ph-t>div{background:#fff;border:1px solid #DAD6CC;border-radius:3px;padding:6px 7px;text-align:left;}
+  .ph-t b{display:block;font-family:'Chakra Petch',sans-serif;font-size:17px;color:#17382B;margin-top:2px;} .ph-t small{font-size:7px;color:#666;}
+  .ph-r span{display:flex;justify-content:space-between;font-size:8.5px;background:#fff;border:1px solid #DAD6CC;padding:6px 8px;margin-bottom:5px;color:#222;} .ph-r b{font-family:'Space Mono',monospace;font-size:8.5px;}
+  .ph-btn{margin-top:auto;background:#D9302A;color:#fff;border-radius:3px;padding:8px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;}
+  .cc{width:360px;height:250px;border-radius:18px;background:linear-gradient(135deg,#0D1E3A 0%,#1F3F73 60%,#0D1E3A 100%);color:#fff;padding:20px 24px;position:relative;text-align:left;box-shadow:0 14px 30px rgba(13,30,58,.25);}
+  .cc-t{display:flex;justify-content:space-between;align-items:baseline;} .cc-t b{font-family:'Chakra Petch',sans-serif;font-size:20px;letter-spacing:.12em;} .cc-t span{font-size:9px;opacity:.7;white-space:nowrap;}
+  .cc-chip{width:42px;height:32px;border-radius:6px;background:linear-gradient(135deg,#E6C979,#B8963E);margin:16px 0 10px;}
+  .cc-num{font-family:'Space Mono',monospace;font-size:14px;white-space:nowrap;letter-spacing:.08em;}
+  .cc-b{display:flex;justify-content:space-between;align-items:flex-end;margin-top:10px;font-size:10px;} .cc-b small{font-size:7px;opacity:.6;} .cc-v{font-family:'Chakra Petch',sans-serif;font-style:italic;font-size:24px;font-weight:700;}
+  .cc-h{position:absolute;left:0;right:0;bottom:0;height:44px;background:#fff;border-radius:0 0 18px 18px;display:flex;align-items:center;justify-content:center;}
+
+  .pf-tbl td{padding-top:6px !important;padding-bottom:6px !important;}
+  .pf-tbl td.hm{background:#fff !important;border-right:1px solid #E3E8F0;} .pf-tbl .hmw{display:flex;align-items:center;gap:18px;} .pf-tbl .hmw img{width:140px;height:92px;object-fit:contain;flex:none;}
+  .pf-tbl .hmw b{display:block;font-size:20px;} .pf-tbl .hmw span{display:block;margin-top:3px;}
+  .mp-hero em,.mp-hero b{color:#D9302A !important;} .mp-hero{background:#FFF4F3;}
+  .mk-kpi.neg{border-left-color:#C0261D !important;background:#FFF6F5 !important;} .mk-kpi.neg .n{color:#C0261D !important;} .ng{font-size:.75em;margin-right:3px;font-weight:700;}
+  .ph-img{height:72px !important;background:url(assets/img_hunk.png) center/contain no-repeat !important;}
+  .ph{height:388px !important;gap:5px !important;} .ph-img{height:64px !important;}
+  .ph-p{background:#fff;border:1px solid #DAD6CC;border-radius:4px;padding:6px 8px;display:flex;flex-direction:column;gap:3px;text-align:left;}
+  .ph-pr{display:flex;align-items:center;gap:6px;font-size:8.5px;color:#222;} .ph-pr i{font-style:normal;width:12px;height:12px;border-radius:50%;background:#1E7B4B;color:#fff;font-size:8px;line-height:12px;text-align:center;font-weight:700;flex:none;} .ph-pr span{flex:1;} .ph-pr b{font-family:'Space Mono',monospace;font-size:8.5px;}
+  .rg-body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:20px;padding:20px 110px 30px;}
+  .rg-p{font-family:'Chakra Petch',sans-serif;font-size:25px;line-height:1.35;font-weight:500;color:var(--navy);margin:0;}
+  .rg-hl{color:#1E7B4B;font-weight:700;}
+  .rg-by{display:flex;align-items:center;gap:12px;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-soft);margin-top:6px;} .rg-by i{width:46px;height:3px;background:#D9302A;display:block;}
+  .q4{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+  .q{display:flex;flex-direction:column;min-width:0;padding:16px 18px;} .q .gw-r{margin-top:7px;}
+  .q-f{font-size:9px;color:var(--grey-soft);margin-top:auto;padding-top:6px;}
+  .q-p{font-size:13px;line-height:1.5;color:var(--grey-dark);margin:8px 0 10px;}
+  .q-lg{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;font-size:11px;color:var(--grey-dark);} .q-lg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;}
+  .hub{position:relative;flex:none;height:270px;margin:auto 0;} .hub-l{position:absolute;inset:0;width:100%;height:100%;}
+  .hub-c{position:absolute;left:50%;top:44%;width:112px;height:112px;margin:-56px 0 0 -56px;border-radius:50%;background:#fff;border:2px solid #0D1E3A;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(13,30,58,.15);} .hub-c img{width:96px;}
+  .hub-n{position:absolute;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;width:112px;} .hub-n b{font-size:10.5px;line-height:1.2;color:var(--navy);} .hub-n svg{width:34px;height:34px;}
+  .hub-n.n1{left:-4px;top:2%;} .hub-n.n2{right:-4px;top:2%;} .hub-n.n3{left:50%;margin-left:-56px;bottom:0;}
+  .q-tag{display:inline-block;font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;background:#E8EFE9;color:#1E7B4B;padding:3px 9px;border-radius:3px;margin-top:12px;font-weight:700;}
+  .q-hr{width:60%;height:2px;background:var(--grey-rule);margin:12px auto 0;}
+  .hub4 .hub-n.n1{left:-4px;top:0;} .hub4 .hub-n.n2{right:-4px;top:0;} .hub4 .hub-n.n4{left:-4px;bottom:0;top:auto;} .hub4 .hub-n.n5{right:-4px;bottom:0;top:auto;left:auto;margin-left:0;}
+  .hub4 .hub-c{top:50%;}
+  .pos{flex:1;display:flex;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;gap:0;margin-top:6px;}
+  .pos-i{display:flex;flex-direction:column;align-items:center;gap:6px;} .pos-i small{font-size:11px;color:var(--grey-soft);}
+  .pos-l{width:2px;height:44px;background:var(--grey-rule);margin:8px auto;}
+  .pos .n{display:inline-block;border:1px solid var(--grey-rule);border-radius:24px;padding:12px 26px;font-size:16px;font-weight:600;color:var(--grey-dark);background:#fff;}
+  .pos .n.hero{background:#1E7B4B;border-color:#1E7B4B;color:#fff;font-size:19px;padding:15px 32px;}
+  #s7 .right p.cl-p{font-family:'Chakra Petch',sans-serif;font-size:21px;line-height:1.45;font-weight:500;color:var(--grey-dark);text-align:left;margin:0;} #s7 .right p.cl-p b{color:#1E7B4B;font-weight:700;} #s7 .right p.cl-lead{font-family:'Chakra Petch',sans-serif;font-size:34px;line-height:1.15;font-weight:700;color:var(--navy);text-align:left;margin:0 0 22px;}
+  #s7 .right p.cl-hl{color:#1E7B4B;font-weight:700;margin-bottom:0;}
+#lang-btn{position:fixed;top:14px;right:14px;z-index:10000;background:rgba(0,0,0,.7);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:20px;padding:6px 14px;font-family:'Space Mono',monospace;font-size:12px;cursor:pointer;letter-spacing:.08em}#lang-btn:hover{background:#1a2b5f}
+</style>
+</head>
+<body>
+<div id="pw-gate" style="position:fixed;inset:0;z-index:9999;background:#f5f5f3;display:flex;align-items:center;justify-content:center;font-family:'Manrope',sans-serif;">
+  <div style="text-align:center;max-width:380px;width:90%;">
+    <!-- APEX logo -->
+    <div style="margin-bottom:32px;">
+      <img src="assets/img_b61194b4f8.png" alt="Grupo APEX Americas" style="max-width:280px;width:100%;object-fit:contain;">
+    </div>
+    <div style="width:40px;height:1px;background:#0D1E3A;margin:0 auto 32px;"></div>
+    <div style="font-family:'Chakra Petch',sans-serif;font-size:15px;letter-spacing:.12em;color:#3a3f4a;margin-bottom:24px;text-transform:uppercase;">Documento Confidencial</div>
+    <div style="position:relative;margin-bottom:12px;">
+      <input id="pw-input" type="password" placeholder="Contraseña de acceso"
+        style="width:100%;box-sizing:border-box;padding:14px 48px 14px 18px;border:1.5px solid #d0d3d8;border-radius:4px;font-family:'Manrope',sans-serif;font-size:14px;color:#0D1E3A;background:#fff;outline:none;letter-spacing:.05em;transition:border-color .2s;"
+        onkeydown="if(event.key==='Enter')checkPw()"
+        onfocus="this.style.borderColor='#0D1E3A'"
+        onblur="this.style.borderColor='#d0d3d8'">
+      <button onclick="toggleVis()" style="position:absolute;right:14px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;padding:0;color:#8a8f9a;" title="Mostrar/ocultar">
+        <svg id="eye-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+        </svg>
+      </button>
+    </div>
+    <div id="pw-error" style="font-size:11px;color:#c0392b;letter-spacing:.04em;min-height:16px;margin-bottom:12px;opacity:0;transition:opacity .2s;"></div>
+    <button onclick="checkPw()"
+      style="width:100%;padding:14px;background:#0D1E3A;color:#fff;border:none;border-radius:4px;font-family:'Manrope',sans-serif;font-size:13px;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;transition:background .2s;"
+      onmouseover="this.style.background='#1a3060'"
+      onmouseout="this.style.background='#0D1E3A'">
+      Acceder
+    </button>
+    <div style="margin-top:32px;font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.2em;color:#c0c4cc;text-transform:uppercase;">Confidencial · Solo Uso Interno</div>
+  </div>
+</div>
+
+<script>
+function checkPw() {
+  var val = document.getElementById('pw-input').value;
+  var err = document.getElementById('pw-error');
+  if (val === 'Hero2026') {
+    var gate = document.getElementById('pw-gate');
+    gate.style.opacity = '0';
+    gate.style.transition = 'opacity .4s';
+    setTimeout(function(){ gate.style.display = 'none'; }, 400);
+  } else {
+    err.textContent = 'Contraseña incorrecta. Intente nuevamente.';
+    err.style.opacity = '1';
+    document.getElementById('pw-input').value = '';
+    document.getElementById('pw-input').focus();
+    setTimeout(function(){ err.style.opacity = '0'; }, 3000);
+  }
+}
+function toggleVis() {
+  var inp = document.getElementById('pw-input');
+  inp.type = inp.type === 'password' ? 'text' : 'password';
+}
+</script>
+
+<div id="viewport"><div id="slides-wrapper">
+
+<!-- ═══ S1 COVER ═══ -->
+<div class="slide active" id="s1">
+  <div class="left">
+    
+    <div style="height:32px;"></div>
+    <h1>Propuesta de<br><em>Distribución</em></h1>
+    <p class="sub">Hero MotoCorp &nbsp;·&nbsp; Venezuela, Centro América &amp; el Caribe</p>
+    <div class="meta">
+      <div class="mi"><label>Mercados objetivo</label><span>Venezuela · Centro América · Caribe</span></div>
+      <div class="mi"><label>Fecha</label><span>Junio 2026</span></div>
+      <div class="mi"><label>Clasificación</label><span>Confidencial</span></div>
+    </div>
+  </div>
+  <div class="right">
+    <div class="logo-center" style="flex-direction:column;gap:20px;padding:40px;">
+      <img src="assets/img_b61194b4f8.png" alt="Grupo APEX Americas" style="max-width:320px;width:100%;object-fit:contain;">
+      <div style="font-family:'Chakra Petch',sans-serif;font-size:28px;font-weight:300;color:var(--grey-light);letter-spacing:.2em;">×</div>
+      <img src="assets/img_08f7ff0571.png" alt="Hero MotoCorp" style="max-width:130px;width:100%;object-fit:contain;">
+    </div>
+  </div>
+  <span class="pg">01 / 07</span>
+</div>
+
+<!-- ═══ S2 AGENDA ═══ -->
+<div class="slide" id="s2">
+  <div class="left">
+    <h2>Estructura de la Propuesta</h2>
+    <div style="width:28px;height:2px;background:var(--grey-light);margin:10px 0;"></div>
+    <p>Tres partes: <strong style="color:rgba(255,255,255,.65);">quiénes somos</strong> y nuestra experiencia en el sector, cómo <strong style="color:rgba(255,255,255,.65);">entendemos el mercado venezolano</strong>, y nuestra <strong style="color:rgba(255,255,255,.65);">propuesta de distribución</strong> para Hero MotoCorp.</p>
+  </div>
+  <div class="right" style="position:absolute;left:280px;top:0;right:0;bottom:0;padding:28px 48px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+    <div style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);margin:0 0 2px;padding:0 2px;">Parte 1 — Quiénes Somos</div>
+    <div class="ai" data-go="s3"><span class="an">01</span><span class="as" style="color:var(--navy);" data-pg="s3"></span><span class="at">Estructura Corporativa</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div></div>
+    <div class="ai" data-go="sorg"><span class="an">02</span><span class="as" style="color:var(--navy);" data-pg="sorg"></span><span class="at">Organigrama Propuesto</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="4" rx="1"/><rect x="2" y="18" width="6" height="4" rx="1"/><rect x="16" y="18" width="6" height="4" rx="1"/><line x1="12" y1="6" x2="12" y2="12"/><line x1="5" y1="18" x2="5" y2="14"/><line x1="19" y1="18" x2="19" y2="14"/><line x1="5" y1="14" x2="19" y2="14"/></svg></div></div>
+    <div class="ai" data-go="s4"><span class="an">03</span><span class="as" style="color:var(--navy);" data-pg="s4"></span><span class="at">Fortalezas &amp; Propuesta de Valor</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg></div></div>
+    <div style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);margin:8px 0 2px;padding:0 2px;">Parte 2 — Entendimiento del Mercado Venezolano</div>
+    <div class="ai" data-go="cx1"><span class="an">04</span><span class="as" style="color:var(--navy);" data-pg="cx1"></span><span class="at">Venezuela 2026 · Reapertura &amp; Mercado Virgen</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></svg></div></div>
+    <div class="ai" data-go="m1"><span class="an">05</span><span class="as" style="color:var(--navy);" data-pg="m1"></span><span class="at">Mercado Venezolano · Tamaño &amp; Estructura</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div></div>
+    <div class="ai" data-go="m2"><span class="an">06</span><span class="as" style="color:var(--navy);" data-pg="m2"></span><span class="at">Oportunidad de Entrada &amp; Brecha Competitiva</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div></div>
+    <div class="ai" data-go="m3"><span class="an">07</span><span class="as" style="color:var(--navy);" data-pg="m3"></span><span class="at">Marco Regulatorio · Importación &amp; Ensamblaje</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div></div>
+    <div style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);margin:8px 0 2px;padding:0 2px;">Parte 3 — Nuestra Propuesta</div>
+    <div class="ai" data-go="shr"><span class="an">08</span><span class="as" style="color:var(--navy);" data-pg="shr"></span><span class="at">Meta de Participación de Mercado</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 12V2"/><path d="M12 12l7 5"/></svg></div></div>
+    <div class="ai" data-go="bm"><span class="an">09</span><span class="as" style="color:var(--navy);" data-pg="bm"></span><span class="at">Benchmark de Puntos de Venta</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M10 21v-6h4v6"/></svg></div></div>
+    <div class="ai" data-go="sp"><span class="an">10</span><span class="as" style="color:var(--navy);" data-pg="sp"></span><span class="at">Portafolio Propuesto &amp; Efecto Arancel</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-8h5l3 8M10 9L8 6h3"/></svg></div></div>
+    <div class="ai" data-go="spl"><span class="an">11</span><span class="as" style="color:var(--navy);" data-pg="spl"></span><span class="at">Lógica del Portafolio</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="14" y2="18"/></svg></div></div>
+    <div class="ai" data-go="s6"><span class="an">12</span><span class="as" style="color:var(--navy);" data-pg="s6"></span><span class="at">Estrategia de Mercadeo &amp; Distribución</span><div class="aico"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 8 12 12 14 14"/></svg></div></div>
+  </div>
+  <span class="pg"></span>
+</div>
+
+<!-- ═══ S3 ESTRUCTURA ═══ -->
+<div class="slide" id="s3">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 1 · Quiénes Somos</div><h2>Estructura Corporativa</h2></div>
+      
+    </div>
+    <div class="body" style="flex:1;padding:22px 52px 16px;display:flex;flex-direction:column;align-items:stretch;gap:0;">
+      <div style="display:flex;justify-content:center;"><div class="oc-apex" style="max-width:640px;"><div class="oct">GRUPO APEX AMERICAS</div><div class="ocs">Entidad constituida por MAG, Baikal y APAMO (33% cada uno) · Mandato de distribución exclusiva de Hero MotoCorp en Venezuela, Centro América &amp; el Caribe</div></div></div>
+      <div style="display:flex;justify-content:center;"><div style="width:2px;height:26px;background:var(--grey-light);"></div></div>
+      <div class="oc3t">
+        <div class="oc3c"><div class="oc-node mag"><div class="oct">MAG</div><div class="ocs">Maldonado Automotive Group</div></div><div class="oc-vl3"></div>
+          <div class="oc-pills"><span class="ocp n">Toyota</span><span class="ocp n">Ford</span><span class="ocp n">Stellantis</span><span class="ocp n">Chrysler</span><span class="ocp n">Chevrolet</span><span class="ocp n">General Motors</span><span class="ocp n">Navistar</span><span class="ocp n">Suzuki</span><span class="ocp n">Jeep</span><span class="ocp n">Dodge</span><span class="ocp n">Mercedes-Benz</span><span class="ocp n">Isuzu</span><span class="ocp n">Nissan</span><span class="ocp n">Hyundai</span></div>
+          <div class="osb"><div class="osl">MAG · Operaciones Venezuela</div><p>Más de cinco décadas gestionando 14 franquicias de los principales fabricantes globales. Red de 9 entidades activas con infraestructura certificada OEM lista para activar el mandato Hero desde el día uno.</p></div></div>
+        <div class="oc3c"><div class="oc-node bk"><div class="oct">BAIKAL</div><div class="ocs">Baikal Motors Group</div></div><div class="oc-vl3"></div>
+          <div class="oc-pills"><span class="ocp n">Yamaha Motorcycles</span><span class="ocp n">Suzuki Motorcycles</span><span class="ocp n">Suzuki Nautical Motors</span><span class="ocp n">Yamaha Nautical Motors</span><span class="ocp n">Mercury Nautical Motors</span></div>
+          <div class="osb"><div class="osl">BAIKAL · Retail &amp; Flotas</div><p>Baikal atiende tanto la venta al retail como de flotas, con base en la experiencia corporativa en el sector adquirida principalmente en GM y Goodyear durante múltiples años.</p></div></div>
+        <div class="oc3c"><div class="oc-node apamo"><div class="oct">APAMO</div><div class="ocs">Aparicio Moscoso Group</div></div><div class="oc-vl3"></div>
+          <div class="oc-pills"><span class="ocp">Textiles</span><span class="ocp">Químicos</span><span class="ocp">Distribución</span><span class="ocp">Centro América</span><span class="ocp">Frameworks LATAM</span></div>
+          <div class="osb"><div class="osl">APAMO · Excelencia en Distribución</div><p>Experiencia operativa en distribución de múltiples verticales a través de Centro América. Conocimiento profundo de los marcos geopolíticos y regulatorios complejos de la región latinoamericana.</p></div></div>
+      </div>
+    </div>
+    <span class="pg">03 / 07</span>
+  </div>
+</div>
+
+<!-- ═══ S_ORG: PROPUESTA ESTRUCTURA ORGANIZACIONAL ═══ -->
+<div class="slide" id="sorg">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div>
+        <div class="tag tag-ghost" style="margin-bottom:5px;">Parte 1 · Estructura Organizacional</div>
+        <h2>Grupo APEX Americas — Organigrama Propuesto</h2>
+      </div>
+      <div style="font-size:11px;color:rgba(255,255,255,.4);text-align:right;max-width:280px;line-height:1.5;">Estructura diseñada para la gestión del mandato Hero MotoCorp en Venezuela</div>
+    </div>
+    <div style="flex:1;padding:16px 40px 18px;display:flex;flex-direction:column;align-items:center;overflow:hidden;">
+
+      <!-- BOARD -->
+      <div style="display:flex;gap:8px;align-items:center;margin-bottom:4px;">
+        <div style="background:var(--grey-pale);border:1px solid var(--grey-rule);border-radius:4px;padding:6px 20px;text-align:center;">
+          <div style="font-family:'Space Mono',monospace;font-size:7.5px;letter-spacing:.15em;color:var(--grey-soft);text-transform:uppercase;">Junta Directiva</div>
+          <div style="font-size:11px;font-weight:600;color:var(--grey-dark);margin-top:2px;">Jhonny Maldonado &nbsp;·&nbsp; Ricardo Montañez &nbsp;·&nbsp; Diego Aparicio</div>
+          <div style="font-size:9px;color:var(--grey-soft);font-family:'Space Mono',monospace;margin-top:1px;">MAG &nbsp;·&nbsp; BAIKAL &nbsp;·&nbsp; APAMO (33% c/u)</div>
+        </div>
+      </div>
+      <div style="width:2px;height:14px;background:var(--grey-light);"></div>
+
+      <!-- CO-PRESIDENTS -->
+      <div style="display:flex;gap:12px;align-items:stretch;position:relative;"><div style="position:absolute;top:0;left:115px;right:115px;height:2px;background:var(--grey-light);"></div><div style="display:flex;flex-direction:column;align-items:center;width:230px;"><div style="width:2px;height:14px;background:var(--grey-light);"></div><div style="background:var(--navy);color:white;border-radius:5px;padding:8px 12px;text-align:center;width:100%;flex:1;"><div style="font-size:11.5px;font-weight:700;">Jhonny Maldonado</div><div style="font-family:'Space Mono',monospace;font-size:7.5px;opacity:.7;text-transform:uppercase;letter-spacing:.06em;margin-top:3px;line-height:1.35;">Co-Presidente<br>Importación, Registro y Regulación</div></div></div><div style="display:flex;flex-direction:column;align-items:center;width:230px;"><div style="width:2px;height:14px;background:var(--grey-light);"></div><div style="background:var(--navy);color:white;border-radius:5px;padding:8px 12px;text-align:center;width:100%;flex:1;"><div style="font-size:11.5px;font-weight:700;">Ricardo Montañez</div><div style="font-family:'Space Mono',monospace;font-size:7.5px;opacity:.7;text-transform:uppercase;letter-spacing:.06em;margin-top:3px;line-height:1.35;">Co-Presidente<br>Desarrollo Comercial</div></div></div><div style="display:flex;flex-direction:column;align-items:center;width:230px;"><div style="width:2px;height:14px;background:var(--grey-light);"></div><div style="background:var(--navy);color:white;border-radius:5px;padding:8px 12px;text-align:center;width:100%;flex:1;"><div style="font-size:11.5px;font-weight:700;">Diego Aparicio</div><div style="font-family:'Space Mono',monospace;font-size:7.5px;opacity:.7;text-transform:uppercase;letter-spacing:.06em;margin-top:3px;line-height:1.35;">Co-Presidente<br>Finanzas y Estrategia</div></div></div></div>
+      <div style="width:2px;height:14px;background:var(--grey-light);"></div>
+
+      <!-- DEPARTMENTS ROW -->
+      <div style="display:flex;gap:8px;align-items:flex-start;position:relative;width:100%;justify-content:center;">
+        <div style="position:absolute;top:0;left:80px;right:80px;height:2px;background:var(--grey-light);"></div>
+
+        <!-- Dept 1: Ventas B2B -->
+        <div style="display:flex;flex-direction:column;align-items:center;width:162px;">
+          <div style="width:2px;height:14px;background:var(--grey-light);"></div>
+          <div style="background:var(--navy-pale);border:1px solid var(--grey-rule);border-top:2px solid var(--navy);border-radius:4px;padding:8px 10px;text-align:center;width:100%;">
+            <div style="font-size:10px;font-weight:600;color:var(--navy);">Dirección de Ventas B2B</div>
+            <div style="font-size:8.5px;color:var(--grey-soft);margin-top:2px;font-family:'Space Mono',monospace;">Flotas · Delivery · Corporativo</div>
+          </div>
+        </div>
+
+        <!-- Dept 2: Red de Distribución -->
+        <div style="display:flex;flex-direction:column;align-items:center;width:162px;">
+          <div style="width:2px;height:14px;background:var(--grey-light);"></div>
+          <div style="background:var(--navy-pale);border:1px solid var(--grey-rule);border-top:2px solid var(--navy);border-radius:4px;padding:8px 10px;text-align:center;width:100%;">
+            <div style="font-size:10px;font-weight:600;color:var(--navy);">Desarrollo de Red</div>
+            <div style="font-size:8.5px;color:var(--grey-soft);margin-top:2px;font-family:'Space Mono',monospace;">Dealers · Retailers · Inversores</div>
+          </div>
+        </div>
+
+        <!-- Dept 3: Marca & Marketing -->
+        <div style="display:flex;flex-direction:column;align-items:center;width:162px;">
+          <div style="width:2px;height:14px;background:var(--grey-light);"></div>
+          <div style="background:var(--navy-pale);border:1px solid var(--grey-rule);border-top:2px solid var(--navy);border-radius:4px;padding:8px 10px;text-align:center;width:100%;">
+            <div style="font-size:10px;font-weight:600;color:var(--navy);">Marca &amp; Mercadeo</div>
+            <div style="font-size:8.5px;color:var(--grey-soft);margin-top:2px;font-family:'Space Mono',monospace;">Hero Brand · Digital · Campañas</div>
+          </div>
+        </div>
+
+        <!-- Dept 4: Repuestos & Servicio -->
+        <div style="display:flex;flex-direction:column;align-items:center;width:162px;">
+          <div style="width:2px;height:14px;background:var(--grey-light);"></div>
+          <div style="background:var(--navy-pale);border:1px solid var(--grey-rule);border-top:2px solid var(--navy);border-radius:4px;padding:8px 10px;text-align:center;width:100%;">
+            <div style="font-size:10px;font-weight:600;color:var(--navy);">Repuestos &amp; Postventa</div>
+            <div style="font-size:8.5px;color:var(--grey-soft);margin-top:2px;font-family:'Space Mono',monospace;">Parts · Garantías · Servicio Técnico</div>
+          </div>
+        </div>
+
+        <!-- Dept 5: Finanzas -->
+        <div style="display:flex;flex-direction:column;align-items:center;width:162px;">
+          <div style="width:2px;height:14px;background:var(--grey-light);"></div>
+          <div style="background:var(--navy-pale);border:1px solid var(--grey-rule);border-top:2px solid var(--navy);border-radius:4px;padding:8px 10px;text-align:center;width:100%;">
+            <div style="font-size:10px;font-weight:600;color:var(--navy);">Finanzas &amp; Financiamiento</div>
+            <div style="font-size:8.5px;color:var(--grey-soft);margin-top:2px;font-family:'Space Mono',monospace;">Avanza · Operaciones</div>
+          </div>
+        </div>
+
+      </div>
+      <div style="width:2px;height:12px;background:var(--grey-light);"></div>
+
+      <!-- IN-COUNTRY MANAGERS ROW -->
+      <!-- CITY MANAGERS -->
+      <div style="width:100%;background:var(--white);border:1px solid var(--grey-rule);border-radius:5px;padding:9px 14px;">
+        <div style="font-family:'Space Mono',monospace;font-size:7.5px;letter-spacing:.16em;color:var(--navy);text-transform:uppercase;margin-bottom:7px;text-align:center;">Gerentes de Ciudad — In-Country Managers</div>
+        <div style="display:grid;grid-template-columns:repeat(9,1fr);gap:5px;">
+          <div style="text-align:center;padding:5px 3px;background:var(--page-bg);border-radius:3px;border:1px solid var(--grey-rule);">
+            <div style="font-size:9px;font-weight:600;color:var(--grey-dark);">Caracas</div>
+            <div style="font-size:7.5px;color:var(--grey-soft);font-family:'Space Mono',monospace;margin-top:1px;">Dtto. Capital</div>
+          </div>
+          <div style="text-align:center;padding:5px 3px;background:var(--page-bg);border-radius:3px;border:1px solid var(--grey-rule);">
+            <div style="font-size:9px;font-weight:600;color:var(--grey-dark);">Maracay</div>
+            <div style="font-size:7.5px;color:var(--grey-soft);font-family:'Space Mono',monospace;margin-top:1px;">Aragua · HQ</div>
+          </div>
+          <div style="text-align:center;padding:5px 3px;background:var(--page-bg);border-radius:3px;border:1px solid var(--grey-rule);">
+            <div style="font-size:9px;font-weight:600;color:var(--grey-dark);">Valencia</div>
+            <div style="font-size:7.5px;color:var(--grey-soft);font-family:'Space Mono',monospace;margin-top:1px;">Carabobo</div>
+          </div>
+          <div style="text-align:center;padding:5px 3px;background:var(--page-bg);border-radius:3px;border:1px solid var(--grey-rule);">
+            <div style="font-size:9px;font-weight:600;color:var(--grey-dark);">Maracaibo</div>
+            <div style="font-size:7.5px;color:var(--grey-soft);font-family:'Space Mono',monospace;margin-top:1px;">Zulia</div>
+          </div>
+          <div style="text-align:center;padding:5px 3px;background:var(--page-bg);border-radius:3px;border:1px solid var(--grey-rule);">
+            <div style="font-size:9px;font-weight:600;color:var(--grey-dark);">Barquisimeto</div>
+            <div style="font-size:7.5px;color:var(--grey-soft);font-family:'Space Mono',monospace;margin-top:1px;">Lara</div>
+          </div>
+          <div style="text-align:center;padding:5px 3px;background:var(--page-bg);border-radius:3px;border:1px solid var(--grey-rule);">
+            <div style="font-size:9px;font-weight:600;color:var(--grey-dark);">San Cristóbal</div>
+            <div style="font-size:7.5px;color:var(--grey-soft);font-family:'Space Mono',monospace;margin-top:1px;">Táchira</div>
+          </div>
+          <div style="text-align:center;padding:5px 3px;background:var(--page-bg);border-radius:3px;border:1px solid var(--grey-rule);">
+            <div style="font-size:9px;font-weight:600;color:var(--grey-dark);">Maturín</div>
+            <div style="font-size:7.5px;color:var(--grey-soft);font-family:'Space Mono',monospace;margin-top:1px;">Monagas</div>
+          </div>
+          <div style="text-align:center;padding:5px 3px;background:var(--page-bg);border-radius:3px;border:1px solid var(--grey-rule);">
+            <div style="font-size:9px;font-weight:600;color:var(--grey-dark);">Puerto Ordaz</div>
+            <div style="font-size:7.5px;color:var(--grey-soft);font-family:'Space Mono',monospace;margin-top:1px;">Bolívar</div>
+          </div>
+          <div style="text-align:center;padding:5px 3px;background:var(--grey-pale);border-radius:3px;border:1px dashed var(--grey-rule);">
+            <div style="font-size:9px;font-weight:600;color:var(--grey-soft);">+ Expansión</div>
+            <div style="font-size:7.5px;color:var(--grey-light);font-family:'Space Mono',monospace;margin-top:1px;">Año 2–3</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONNECTOR -->
+      <div style="width:2px;height:10px;background:var(--grey-light);"></div>
+
+      <!-- EQUIPO OPERATIVO POR CIUDAD -->
+      <div style="width:100%;background:var(--white);border:1px solid var(--grey-rule);border-radius:5px;padding:9px 14px;">
+        <div style="font-family:'Space Mono',monospace;font-size:7.5px;letter-spacing:.16em;color:var(--grey-soft);text-transform:uppercase;margin-bottom:7px;text-align:center;">Equipo Operativo por Ciudad — 2 a 3 personas en fase inicial, escala con volumen</div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;">
+
+          <div style="display:flex;gap:10px;align-items:flex-start;padding:8px 12px;background:var(--page-bg);border-radius:4px;border:1px solid var(--grey-rule);border-left:3px solid var(--navy);">
+            <div>
+              <div style="font-size:10px;font-weight:600;color:var(--grey-dark);">Ejecutivo de Ventas B2B</div>
+              <div style="font-size:9px;color:var(--grey-mid);line-height:1.5;margin-top:3px;">Cierre de cuentas de flotas, cooperativas de delivery y clientes corporativos. Principal generador de volumen en fase inicial. Reporta al Gerente de Ciudad.</div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:10px;align-items:flex-start;padding:8px 12px;background:var(--page-bg);border-radius:4px;border:1px solid var(--grey-rule);border-left:3px solid var(--navy-mid);">
+            <div>
+              <div style="font-size:10px;font-weight:600;color:var(--grey-dark);">Ejecutivo de Ventas Retail &amp; Red</div>
+              <div style="font-size:9px;color:var(--grey-mid);line-height:1.5;margin-top:3px;">Gestión de dealers unimarca, concesionarios multimarca y cadenas retail multidepartamento en su ciudad. Responsable del crecimiento del Canal B y Canal C localmente.</div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:10px;align-items:flex-start;padding:8px 12px;background:var(--page-bg);border-radius:4px;border:1px solid var(--grey-rule);border-left:3px solid var(--grey-light);">
+            <div>
+              <div style="font-size:10px;font-weight:600;color:var(--grey-dark);">Técnico de Servicio &amp; Garantías</div>
+              <div style="font-size:9px;color:var(--grey-mid);line-height:1.5;margin-top:3px;">Gestión de postventa, garantías Hero y soporte técnico a la red de dealers y clientes finales. Rol crítico dado que la garantía de 5 años es argumento central de venta.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <span class="pg">07 / 08</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ S4 FORTALEZAS ═══ -->
+<div class="slide" id="s4">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 1 · Fortalezas Clave</div><h2>Propuesta de Valor · Por Qué Grupo APEX</h2></div>
+      
+    </div>
+    <div class="cards">
+
+      <div class="fc feat">
+        <div class="fn">01</div>
+        <div class="fi"><svg class="iw" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3>Operadores Venezolanos con Dominio Nacional</h3>
+        <p>Más de 50 años operando en todos los estados de Venezuela. Conocemos el tejido comercial, fiscal y legal de cada región como operadores nativos — no como extranjeros adaptando modelos foráneos. Una ventaja que no se compra ni se replica en el corto plazo.</p>
+        <div class="fm">Presencia probada en todos los estados · Red comercial nacional</div>
+      </div>
+
+      <div class="fc">
+        <div class="fn">02</div>
+        <div class="fi"><svg class="iw" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Excelencia Operativa en Entornos Complejos</h3>
+        <p>Operamos sin interrupción a través de ciclos económicos, marcos regulatorios cambiantes y contextos geopolíticos desafiantes en Venezuela y Centro América — incluyendo la entrega puntual de productos de alta sensibilidad como insumos médicos hospitalarios. Nuestra capacidad de ejecución en entornos adversos es un activo diferenciador.</p>
+        <div class="fm">Continuidad operativa · Entrega puntual · Logística crítica demostrada</div>
+      </div>
+
+      <div class="fc">
+        <div class="fn">03</div>
+        <div class="fi"><svg class="iw" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+        <h3>Cumplimiento OEM con los Fabricantes más Exigentes del Mundo</h3>
+        <p>Durante más de 50 años, MAG ha cumplido sin excepción los estándares de reporte, auditoría, calidad y volúmenes de Toyota, Ford, Stellantis, Chrysler, Chevrolet, GM, Navistar, Suzuki, Jeep, Dodge, Mercedes-Benz, Isuzu, Nissan y Hyundai. Baikal suma el mismo cumplimiento con Yamaha Motorcycles, Suzuki Motorcycles, Suzuki Nautical, Yamaha Nautical y Mercury Nautical. Esto habla por sí solo de la seriedad del grupo para sostener el mandato Hero.</p>
+        <div class="fm">14 franquicias OEM (MAG) + 5 marcas (Baikal) · Auditorías superadas</div>
+      </div>
+
+      <div class="fc">
+        <div class="fn">04</div>
+        <div class="fi"><svg class="iw" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3>Solvencia Financiera</h3>
+        <p>APEX cuenta con los estados financieros que respaldan cómodamente este mandato y su crecimiento progresivo con nuestros socios. La capacidad de sostener 14 franquicias de fabricantes globales durante décadas es la prueba más directa de la solidez financiera del grupo para comprometerse con Hero a largo plazo.</p>
+        <div class="fm">Estados financieros disponibles · Crecimiento progresivo con socios</div>
+      </div>
+
+      <div class="fc">
+        <div class="fn">05</div>
+        <div class="fi"><svg class="iw" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Infraestructura de Financiamiento</h3>
+        <p>Con <strong>Avanza</strong> — nuestra plataforma digital de financiamiento — ofreceremos tasas competitivas, plazos flexibles y aprobaciones más rápidas que el sistema bancario, potenciando la accesibilidad del producto Hero sin depender de terceros.</p>
+        <div class="fm">Avanza · Financiamiento 100% digital</div>
+      </div>
+
+      <div class="fc">
+        <div class="fn">06</div>
+        <div class="fi"><svg class="iw" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Red de Inversionistas Locales de Alto Calibre</h3>
+        <p>Aportamos acceso a empresarios venezolanos reconocidos que toman el mandato de construir la red regional bajo APEX. Esta red tiene un valor monetario real. Adicionalmente, permite que la inversión de Hero sea más liviana y hace posible algo inusual en Venezuela: <strong>concesionarios de marca única</strong> — un estándar que el mercado local no ofrece hoy.</p>
+        <div class="fm">Red activa · Inversión Hero más eficiente · Single-brand dealers en Venezuela</div>
+      </div>
+
+    </div>
+    <span class="pg">04 / 07</span>
+  </div>
+</div>
+
+
+<!-- ═══ CX1 VENEZUELA 2026 ═══ -->
+<div class="slide" id="cx1">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 2 · Entendimiento del Mercado</div><h2>De potencia petrolera a mercado reabierto</h2></div>
+      <div class="mk-src">Fuentes: BBC Mundo, El Comercio, La Tercera, UPI, CNBC, FMI, Cavenez, Sudeban, El Colombiano</div>
+    </div>
+    <div class="cx-body">
+      <div class="tl"><div class="tn"><div class="yr" style="color:#0D1E3A">Hasta 1998</div><i class="dot" style="border-color:#0D1E3A;color:#0D1E3A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 6 7 6 10a6 6 0 0 1-12 0c0-3 3-6 6-10z"/></svg></i><h4>Potencia petrolera</h4><p>3.2M barriles al día y el mayor PIB per cápita de Latinoamérica.</p></div><div class="tn"><div class="yr" style="color:#B3261E">1999 – 2013</div><i class="dot" style="border-color:#B3261E;color:#B3261E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 4l9 6H3z"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></i><h4>Control estatal</h4><p>Nacionalizaciones, controles y dependencia casi total del crudo.</p></div><div class="tn"><div class="yr" style="color:#B3261E">2014 – 2019</div><i class="dot" style="border-color:#B3261E;color:#B3261E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/><polyline points="16 17 22 17 22 11"/></svg></i><h4>Colapso</h4><p>El PIB cae ~70% desde 2013; 8M+ venezolanos emigran. La producción baja a ~0.5M bpd.</p></div><div class="tn"><div class="yr" style="color:#B3261E">2017 – 2025</div><i class="dot" style="border-color:#B3261E;color:#B3261E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></i><h4>Sanciones y aislamiento</h4><p>GM sale (planta expropiada, 2017). Sanciones petroleras desde 2019. En 2018 se venden ~1,000 vehículos.</p></div><div class="tn hot"><div class="yr" style="color:#1E7B4B">3 ene 2026</div><i class="dot" style="border-color:#1E7B4B;color:#1E7B4B"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></i><h4>Transición política</h4><p>Captura de Maduro y gobierno interino. Se abre la economía.</p></div><div class="tn"><div class="yr" style="color:#1E7B4B">2026 →</div><i class="dot" style="border-color:#1E7B4B;color:#1E7B4B"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></i><h4>Reapertura</h4><p>Fondos desbloqueados (~US$5 mil M), sanciones aliviadas y marcas que regresan.</p></div></div>
+      <div class="cx-k">
+        <div class="cx-kc"><div class="n">4–6.5<small>%</small></div><div class="t">Crecimiento del PIB 2026</div><div class="s">FMI 4% · Gobierno 6.5%</div></div>
+        <div class="cx-kc"><div class="n">+58<small>%</small></div><div class="t">Crédito bancario, interanual</div><div class="s">US$4.4 mil M · oct-2026</div></div>
+        <div class="cx-kc"><div class="n">64K</div><div class="t">Vehículos nuevos en 2026e</div><div class="s">Cavenez · vs ~1K en 2018</div></div>
+        <div class="cx-kc"><div class="n">17<small>+</small></div><div class="t">Empresas que vuelven o exploran</div><div class="s">Energía, consumo, retail, autos</div></div>
+      </div>
+      <div class="cx-strip"><div class="cx-pill"><b>Dólar</b>Economía dolarizada de facto, con planes de dolarizar oficialmente en los próximos 24 meses.</div></div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+<!-- ═══ CX2 GREENFIELD ═══ -->
+<div class="slide" id="cx2">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 2 · Entendimiento del Mercado</div><h2>Un mercado virgen, con las marcas volviendo</h2></div>
+      <div class="mk-src">Fuentes: Cavenez, Favenpa, EFE, Bloomberg Línea, Motor.com.co, FashionNetwork, El Diario</div>
+    </div>
+    <div class="cx-body">
+      <div class="cx-2">
+        <div class="cx-card">
+          <div class="mk-lbl">Vehículos nuevos vendidos en Venezuela · unidades</div>
+          <div class="cx-ch">
+            <div class="cx-col"><div class="cx-v">~1K</div><div class="cx-bw" style="height:2%"><div class="cx-bar lo" style="height:100%;min-height:3px"></div></div><div class="cx-yr">2018</div></div>
+            <div class="cx-col"><div class="cx-v">17.6K</div><div class="cx-bw" style="height:27%"><div class="cx-bar" style="height:100%"></div></div><div class="cx-yr">2024</div></div>
+            <div class="cx-col"><div class="cx-g">+120%</div><div class="cx-v">38.6K</div><div class="cx-bw" style="height:60%"><div class="cx-bar" style="height:100%"></div></div><div class="cx-yr">2025</div></div>
+            <div class="cx-col"><div class="cx-g">+65%</div><div class="cx-v">64K</div><div class="cx-bw" style="height:100%"><div class="cx-bar proj" style="height:11%"></div><div class="cx-bar" style="height:89%;border-radius:0"></div></div><div class="cx-yr">2026e</div></div>
+          </div>
+          <div class="mk-note" style="margin-top:10px;">2026: 57,172 unidades vendidas a noviembre (+48%, el mayor volumen desde 2013); cierre estimado por Cavenez &gt;64,000. Zona rayada = proyección.</div>
+        </div>
+        <div class="cx-card">
+          <div class="mk-lbl">Las marcas ya están volviendo</div>
+          <div class="cx-grp"><div class="gt">Autos · ya operan</div><div class="cx-ch2"><span><b>Toyota</b></span><span><b>VW</b></span><span><b>Hyundai</b></span><span><b>Kia</b></span><span><b>Honda</b></span><span><b>Renault</b></span><span><b>Fiat</b></span><span><b>Ford</b></span><span><b>RAM</b></span><span><b>Jeep</b> (envíos tras 11 años)</span></div></div>
+          <div class="cx-grp"><div class="gt">Evalúan su regreso</div><div class="cx-ch2"><span><b>GM</b> prepara oferta para volver</span><span><b>Marcas icónicas de EE. UU.</b> en conversaciones</span></div></div>
+          <div class="cx-grp"><div class="gt">Retail y consumo</div><div class="cx-ch2"><span><b>Zara</b> regresó</span><span><b>H&amp;M</b> abre 2.ª tienda (nov-26)</span><span>64 aperturas en 2025 · ~40 previstas en 2026</span></div></div>
+          <div class="cx-grp"><div class="gt">Motos</div><div class="cx-ch2"><span><b>Kove</b> lanza marca vía Empire Keeway (nov-26)</span></div></div>
+        </div>
+      </div>
+      <div class="cx-s3"><div><b>40+</b><span>marcas nuevas de vehículos en 7 meses de 2026</span></div><div><b>20</b><span>marcas activas afiliadas a Cavenez</span></div><div><b>≈4%</b><span>del PIB es el crédito bancario: todo por financiar</span></div></div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+<!-- ═══ M1 MERCADO EN CIFRAS ═══ -->
+<div class="slide" id="m1">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 2 · Entendimiento del Mercado</div><h2>Mercado Venezolano · Tamaño &amp; Estructura</h2></div>
+      <div class="mk-src">Fuentes: Estudio de Mercado APEX (mayo 2026) · AIFEM vía boletines regionales ANDI (dic-2025, sep-2026)</div>
+    </div>
+    <div class="mk-body" style="grid-template-columns:1.12fr .88fr;">
+      <div class="mk-card">
+        <div class="mk-lbl">Participación de mercado estimada por marca · 2025</div>
+        <div class="mk-h">Bera y Empire Keeway concentran ~60–75% del mercado — y Hero no está en él</div>
+        <div class="mk-bar mk-bh"><span>Marca</span><span></span><span>Part. est.</span><span>Puntos</span></div>
+<div class="mk-bar"><span class="mk-bn"><span class="lg lg-bera"></span>Bera</span><div class="mk-track"><div class="mk-fill" style="width:90.0%"></div></div><span class="mk-bv">~40–50%</span><span class="mk-bp">200+</span></div>
+<div class="mk-bar"><span class="mk-bn"><span class="lg lg-ek"></span>Empire Keeway</span><div class="mk-track"><div class="mk-fill" style="width:45.0%"></div></div><span class="mk-bv">~20–25%</span><span class="mk-bp">180+</span></div>
+<div class="mk-bar"><span class="mk-bn"><span class="lg lg-toro"></span>Motos Toro</span><div class="mk-track"><div class="mk-fill" style="width:20.0%"></div></div><span class="mk-bv">~8–12%</span><span class="mk-bp">100+</span></div>
+<div class="mk-bar"><span class="mk-bn"><span class="lg lg-ava"></span>AVA Motos</span><div class="mk-track"><div class="mk-fill" style="width:16.0%"></div></div><span class="mk-bv">~8%</span><span class="mk-bp">100+</span></div>
+<div class="mk-bar"><span class="mk-bn"><span class="lg lg-escuda"></span>Escuda</span><div class="mk-track"><div class="mk-fill" style="width:10.0%"></div></div><span class="mk-bv">~5%</span><span class="mk-bp">42</span></div>
+<div class="mk-bar"><span class="mk-bn"><span class="lg lg-haojue"></span>Haojue / HJM</span><div class="mk-track"><div class="mk-fill" style="width:7.0%"></div></div><span class="mk-bv">~3–4%</span><span class="mk-bp">~10–15</span></div>
+<div class="mk-bar"><span class="mk-bn"><span class="lg lg-tvs"></span>TVS Motor</span><div class="mk-track"><div class="mk-fill" style="width:6.0%"></div></div><span class="mk-bv">~3%</span><span class="mk-bp">9</span></div>
+<div class="mk-bar"><span class="mk-bn"><span class="lg lg-yamaha"></span>Yamaha</span><div class="mk-track"><div class="mk-fill" style="width:5.0%"></div></div><span class="mk-bv">~2–3%</span><span class="mk-bp">24+</span></div>
+<div class="mk-bar"><span class="mk-bn"><span class="lg lg-bajaj"></span>Bajaj</span><div class="mk-track"><div class="mk-fill" style="width:4.0%"></div></div><span class="mk-bv">~2%</span><span class="mk-bp">~6</span></div>
+<div class="mk-bar mk-hero"><span class="mk-bn"><span class="lg lg-hero c"></span>Hero MotoCorp</span><div class="mk-track mk-empty"></div><span class="mk-bv">0% · AUSENTE</span><span class="mk-bp">0</span></div>
+        <div class="mk-note">Participaciones estimadas por el estudio de mercado APEX (mayo 2026), previas a la caída de ventas de 2026. Resto de marcas (MD Haojin, Kawasaki, Suzuki, CFMOTO, QJMotor, VOGE, KAYO, Kadi, Forza, Vento y otras) con menos de ~3% cada una.</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div class="mk-kpis">
+          <div class="mk-kpi mk-trend">
+            <div class="mk-lbl">Ventas anuales · ensambladores AIFEM (unidades)</div>
+            <div class="mk-tr mk-tr4">
+              <div class="b"><div class="v">~300,000</div><div class="bar" style="height:21px"></div><div class="y">2023*</div></div>
+              <div class="d">+108%</div>
+              <div class="b"><div class="v">624,774</div><div class="bar" style="height:44px"></div><div class="y">2024</div></div>
+              <div class="d dn">−16%</div>
+              <div class="b"><div class="v">524,506</div><div class="bar" style="height:37px"></div><div class="y">2025</div></div>
+              <div class="d dn">−26%**</div>
+              <div class="b"><div class="v">334,270</div><div class="bar dn" style="height:24px"></div><div class="y">ene–sep 26</div></div>
+            </div>
+            <div class="l">El mercado se duplicó en 2024 y se contrajo desde 2025: arancel de 35%, permiso COMEX y trabas aduaneras encarecieron la moto. *2023 = producción estimada. **vs. ene–sep 2025 (451,880).</div>
+          </div>
+          <div class="mk-kpi"><div class="n">1M+</div><div class="l">Parque registrado (INTT 2024): delivery, mototaxi y transporte personal</div></div>
+          <div class="mk-kpi"><div class="n">90%</div><div class="l">Motos de origen chino</div></div>
+          <div class="mk-kpi"><div class="n">~80%</div><div class="l">Unidades ensambladas localmente en CKD (AIFEM)</div></div>
+          <div class="mk-kpi"><div class="n">0</div><div class="l">Redes 3S nacionales de un OEM indio</div></div>
+        </div>
+        <div class="mk-callout">
+          <div class="mk-lbl" style="color:rgba(255,255,255,.45);margin-bottom:4px;">Hero MotoCorp en Venezuela</div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <div style="font-family:'Chakra Petch',sans-serif;font-size:44px;font-weight:700;line-height:1;">0%</div>
+            <div style="font-size:12px;line-height:1.55;color:rgba(255,255,255,.75);">Sin distribuidor, sin registro MEIV y sin red 3S. <strong style="color:white;">Mercado abierto, aunque en contracción regulatoria.</strong></div>
+          </div>
+        </div>
+        <div class="mk-card" style="padding:10px 16px;">
+          <div class="mk-lbl" style="margin-bottom:4px;">Capacidad instalada de ensamblaje · unidades / año</div>
+          <div class="mk-cap"><span>Empire Keeway</span><b>100,000+</b></div>
+          <div class="mk-cap"><span>Bera · 5 líneas</span><b>50,000–70,000+</b></div>
+          <div class="mk-cap"><span>Motos Toro · meta declarada</span><b>108,000</b></div>
+        </div>
+      </div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+
+<!-- ═══ MP CUOTA MARCAS INTERNACIONALES ═══ -->
+<div class="slide" id="mp">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 2 · Entendimiento del Mercado</div><h2>Marcas Internacionales · Cuota Relativa</h2></div>
+      <div class="mk-src">Fuentes: Estudio de Mercado APEX (abr–may 2026) · AIFEM · objetivo Hero: 6% (año 3) · mercado base ~450,000 unidades/año</div>
+    </div>
+    <div class="cx-body">
+      <div class="mp-g">
+        <div class="cx-card mp-l">
+          <div class="mk-lbl">Marcas internacionales + objetivo Hero (rayado)</div>
+          <div class="mp-pie" style="position:relative;"><span class="lg c lg-hero" style="position:absolute;left:50%;top:50%;width:120px;height:46px;margin:-23px 0 0 -60px;"></span><svg viewBox="0 0 300 300" width="320" height="320"><defs><pattern id="hz" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><rect width="4" height="8" fill="#D9302A"/></pattern></defs><path d="M150.0 10.0 A140 140 0 0 1 281.6 102.1 L230.8 120.6 A86 86 0 0 0 150.0 64.0Z" fill="#0D1E3A" stroke="#fff" stroke-width="2" /><path d="M281.6 102.1 A140 140 0 0 1 257.2 240.0 L215.9 205.3 A86 86 0 0 0 230.8 120.6Z" fill="#3A5A8C" stroke="#fff" stroke-width="2" /><path d="M257.2 240.0 A140 140 0 0 1 150.0 290.0 L150.0 236.0 A86 86 0 0 0 215.9 205.3Z" fill="#7C93B8" stroke="#fff" stroke-width="2" /><path d="M150.0 290.0 A140 140 0 0 1 60.0 257.2 L94.7 215.9 A86 86 0 0 0 150.0 236.0Z" fill="#B26A00" stroke="#fff" stroke-width="2" /><path d="M60.0 257.2 A140 140 0 0 1 28.8 220.0 L75.5 193.0 A86 86 0 0 0 94.7 215.9Z" fill="#1E7B4B" stroke="#fff" stroke-width="2" /><path d="M28.8 220.0 A140 140 0 0 1 150.0 10.0 L150.0 64.0 A86 86 0 0 0 75.5 193.0Z" fill="url(#hz)" stroke="#fff" stroke-width="2" /><path d="" /><circle cx="150" cy="150" r="140" fill="none"/></svg></div>
+        </div>
+        <div class="cx-card mp-r">
+          <div class="mp-h"><span>Marca</span><span>% del total</span><span>% del mercado</span></div>
+          <div class="mp-row"><i style="background:#0D1E3A"></i><span class="lg c lg-haojue"></span><b>Haojue</b><em>19%</em><u>3–4%</u></div>
+          <div class="mp-row"><i style="background:#3A5A8C"></i><span class="lg c lg-tvs"></span><b>TVS</b><em>17%</em><u>~3%</u></div>
+          <div class="mp-row"><i style="background:#7C93B8"></i><span class="lg c lg-yamaha"></span><b>Yamaha</b><em>14%</em><u>2–3%</u></div>
+          <div class="mp-row"><i style="background:#B26A00"></i><span class="lg c lg-bajaj"></span><b>Bajaj</b><em>11%</em><u>~2%</u></div>
+          <div class="mp-row"><i style="background:#1E7B4B"></i><span class="lg c lg-suzuki"></span><b>Suzuki</b><em>6%</em><u>~1%</u></div>
+          <div class="mp-row mp-hero"><i style="background:repeating-linear-gradient(45deg,#D9302A 0 3px,#fff 3px 6px);border:1px solid #D9302A"></i><span class="lg c lg-hero"></span><b>Hero</b><em>33%</em><u>6% objetivo</u></div>
+        </div>
+      </div>
+      <div class="cx-call"><div class="big">Con 6% del mercado, Hero sería la mayor marca internacional del país: 1.5 a 2 veces Haojue.</div><div class="sm">Las internacionales conviven con marcas privadas locales (Bera, EK, Toro, AVA y otras) que concentran el resto del mercado.</div></div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+<!-- ═══ M2 OPORTUNIDAD DE ENTRADA ═══ -->
+<div class="slide" id="m2">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 2 · Entendimiento del Mercado</div><h2>Oportunidad de Entrada · Brecha Competitiva</h2></div>
+      <div class="mk-src">Fuentes: Estudio de Mercado APEX (mayo 2026) · AIFEM y prensa venezolana (oct–nov 2026)</div>
+    </div>
+    <div class="mk-body" style="grid-template-rows:auto 1fr;align-content:start;">
+      <div class="mk-ins">
+        <div class="mk-card"><h4>Ninguna marca líder es un OEM genuino</h4><p>Bera, EK, Toro, AVA y Escuda ensamblan CKD chino sin afiliación OEM y sin garantía respaldada por un fabricante global. Los únicos con OEM real (TVS y Bajaj) operan con 9 y ~6 puntos de venta. Hero entra como OEM #1 del mundo con la garantía más larga del mercado.</p></div>
+        <div class="mk-card"><h4>TVS valida el modelo, pero la ruta se estrechó</h4><p>Servisuministros JPG ensambla CKD en Anzoátegui bajo el régimen MEIV, así que la ruta existe. Pero el permiso COMEX, el arancel de 35% y las placas hoy frenan a todos los ensambladores, sobre todo a los que dependen de kits chinos en volumen. Un OEM con socio registrado y cumplimiento queda mejor posicionado.</p></div>
+        <div class="mk-card"><h4>El mercado se contrajo: manda el costo total</h4><p>Las ventas cayeron 26% en 2026 porque la 125–150cc pasó de ~$950 a ~$1,300 (trabas aduaneras y arancel). El delivery sigue demandando motos, pero con menos tolerancia al precio: gana quien ofrece el menor costo total de propiedad, con garantía y repuestos.</p></div>
+      </div>
+      <div class="mk-card" style="padding:12px 14px;">
+        <div class="mk-lbl">Marcas líderes vs. Hero MotoCorp (propuesto) · modelo de entrada</div>
+        <table class="mk-tbl">
+          <thead><tr><th>Marca</th><th>Precio entrada (USD · abr–may 2026)</th><th>Puntos de venta</th><th>Garantía</th><th>Respaldo OEM</th><th>Financiamiento</th></tr></thead>
+          <tbody>
+<tr><td><span class="lg lg-bera"></span>Bera</td><td>$1,070–1,120</td><td class="g">200+ · 22 estados</td><td class="r">12 m / 12,000 km</td><td class="r">CKD chino genérico</td><td class="g">Propio</td></tr>
+<tr><td><span class="lg lg-ek"></span>Empire Keeway</td><td>$1,270</td><td class="g">180+ · todos los estados</td><td class="g">2 años / 20,000 km</td><td>Keeway (Qianjiang)</td><td class="g">Dale Play</td></tr>
+<tr><td><span class="lg lg-toro"></span>Motos Toro</td><td>$940–1,090</td><td class="g">100+ · ~20 estados</td><td class="r">12 m / 12,000 km</td><td>Loncin / Zongshen</td><td class="g">Rapicredit</td></tr>
+<tr><td><span class="lg lg-ava"></span>AVA Motos</td><td>~$900–1,100</td><td class="g">100+ · nacional</td><td class="r">1 año / 10,000 km</td><td class="r">CKD chino genérico</td><td>Descentralizado</td></tr>
+<tr><td><span class="lg lg-tvs"></span>TVS Motor</td><td>~$1,000</td><td class="r">9 · 9 ciudades</td><td class="g">3 años / 36,000 km</td><td class="g">OEM real · India</td><td class="r">Limitado</td></tr>
+<tr><td><span class="lg lg-bajaj"></span>Bajaj</td><td>~$1,990</td><td class="r">~6 · Caracas, Miranda, Carabobo</td><td class="g">2 años / 24,000 km</td><td class="g">OEM real · India</td><td class="r">Limitado</td></tr>
+<tr class="hero"><td><span class="lg lg-hero c"></span>Hero MotoCorp (propuesto)</td><td>Con arancel de 35%</td><td>~25 en el Año 1</td><td class="g">5 años</td><td class="g">OEM #1 del mundo</td><td class="g">Avanza</td></tr>
+          </tbody>
+        </table>
+        <div class="mk-note">Precios en USD efectivo verificados en dealers y publicaciones del mercado (abril–mayo 2026); desde entonces la 125–150cc básica subió a ~$1,300 (AIFEM, nov-2026). Verde = ventaja · rojo = debilidad.</div>
+      </div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+
+<!-- ═══ REG POSICION REGULATORIA ═══ -->
+<div class="slide" id="reg">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 2 · Entendimiento del Mercado</div><h2>Regulación · Nuestra Posición</h2></div>
+    </div>
+    <div class="rg-body">
+      <p class="rg-p">Desde 2025 el Estado ha introducido nuevas regulaciones que han hecho el mercado más lento, en torno a estándares mínimos de seguridad y calidad de las motos.</p>
+      <p class="rg-p">Junto con un grupo de empresarios importantes y representantes de marcas en el país, en los últimos meses hemos impulsado un esfuerzo institucional para elevar ese mínimo: más seguridad, menor consumo de combustible y menos contaminación.</p>
+      <p class="rg-p">Un piso más alto también sube el precio de entrada del mercado: competir contra marcas locales más baratas deja de ser una desventaja.</p>
+      <p class="rg-p rg-hl">Hero sobresaldrá sobre las demás marcas, junto con el financiamiento y la garantía que ofrecemos.</p>
+      <div class="rg-by"><i></i>Ricardo Montañez · Co-Presidente · participa activamente en este esfuerzo institucional</div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+<!-- ═══ M3 MARCO REGULATORIO ═══ -->
+<div class="slide" id="m3">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 2 · Entendimiento del Mercado</div><h2>Marco Regulatorio · Importación &amp; Ensamblaje</h2></div>
+      <div class="mk-src">Fuentes: Estudio de Mercado APEX (mayo 2026) · AIFEM y prensa venezolana (oct–nov 2026)</div>
+    </div>
+    <div class="mk-body" style="grid-template-columns:1.05fr .95fr;">
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div class="mk-kpis" style="grid-template-columns:repeat(4,1fr);">
+          <div class="mk-kpi neg"><div class="n" style="font-size:26px;"><span class="ng">−</span>35%</div><div class="l">Arancel a motos desde ago–sep 2026 (antes 20%)</div></div>
+          <div class="mk-kpi neg"><div class="n" style="font-size:26px;"><span class="ng">−</span>16%</div><div class="l">Tasa CKD con contenido nacional (previa; vigencia por confirmar)</div></div>
+          <div class="mk-kpi neg"><div class="n" style="font-size:26px;"><span class="ng">−</span>16%</div><div class="l">IVA · exención CKD eliminada el 30-jun-2025</div></div>
+          <div class="mk-kpi neg"><div class="n" style="font-size:26px;"><span class="ng">−</span>~58%</div><div class="l">Carga total sobre CIF si el 35% aplica a CKD (antes ~40%)</div></div>
+        </div>
+        <div class="mk-card" style="padding:12px 14px;">
+          <div class="mk-lbl">Las tres modalidades de importación</div>
+          <table class="mk-tbl">
+            <thead><tr><th>Modalidad</th><th>Arancel</th><th>IVA</th><th>Carga total</th><th>Quién la usa</th></tr></thead>
+            <tbody>
+              <tr><td>CBU · moto terminada</td><td>35%</td><td>16%</td><td>~58%</td><td>Bajaj (Grupo UMA) e importadores sin infraestructura de ensamblaje</td></tr>
+              <tr><td>CKD vía MEIV · sin contenido nacional</td><td>20% → 35%*</td><td>16%</td><td>~40% → ~58%*</td><td>EK, TVS/JPG, Toro, Suzuki · ~15 ensambladores registrados</td></tr>
+              <tr class="hero"><td>CKD vía MEIV · con contenido nacional</td><td>16%*</td><td>16%</td><td>~35%*</td><td>Motos Toro (acuerdo nov-2025): el único calificado hoy</td></tr>
+            </tbody>
+          </table>
+          <div class="mk-note">*Alcance del arancel de 35% sobre kits CKD y vigencia de la tasa de 16% por contenido nacional: por confirmar con el texto de la Gaceta. Cálculo APEX: arancel + IVA 16% sobre (CIF + arancel) + 1% SENIAT.</div>
+        </div>
+        <div class="mk-comp">
+          <div class="mk-card"><h4>Homologación INTT</h4><p>Aprobación de tipo por modelo: 3–6 meses y $5–15K por modelo. La documentación LATAM de Hero es reutilizable.</p></div>
+          <div class="mk-card"><h4>COVENIN &amp; emisiones</h4><p>Equivalentes a normas ECE de fines de los 90 (Euro 1/2): sin ABS ni disco obligatorios. Hero, en Euro 4, cumple con holgura.</p></div>
+          <div class="mk-card"><h4>Placas &amp; aduana</h4><p>La asignación de placas puede demorar la entrega de unidades por meses; en 2026 la nacionalización tardó más de 3 meses ($280 por día por contenedor).</p></div>
+          <div class="mk-card"><h4>Pagos &amp; cambio</h4><p>Contratos y cobros en USD; brecha BCV vs. paralelo de ~15–20%. IGTF de 3% en transacciones bancarias en USD.</p></div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div class="mk-alert"><strong>Volatilidad regulatoria.</strong> El marco se modificó al menos 9 veces desde abril 2024 y en 2026 sumó arancel de 35%, permiso COMEX y alerta sanitaria por accidentes de moto. Las ventas de los ensambladores AIFEM cayeron 26% de enero a septiembre.</div>
+        <div class="mk-card" style="padding:12px 14px;">
+          <div class="mk-lbl">Régimen MEIV · cómo se ensambla en Venezuela</div>
+<div class="mk-step"><div class="sn">1</div><div><div class="st">Constituir entidad legal en Venezuela</div><div class="sd">Ante el MPPIPN: planta física, plan de producción y documentación técnica.</div></div></div>
+<div class="mk-step"><div class="sn">2</div><div><div class="st">Régimen Legal 9 · permiso COMEX</div><div class="sd">Requisito previo a la calificación MEIV (reforma dic-2025). Hoy es el principal cuello de botella: sus demoras detienen líneas de ensamblaje.</div></div></div>
+<div class="mk-step"><div class="sn">3</div><div><div class="st">Solicitud al MPPIPN</div><div class="sd">Especificaciones y listas de partes por modelo; el MPPIPN emite el Oficio de Calificación.</div></div></div>
+<div class="mk-step"><div class="sn">4</div><div><div class="st">Autorización del SENIAT</div><div class="sd">Autorización formal de importación bajo el régimen MEIV.</div></div></div>
+<div class="mk-step"><div class="sn">5</div><div><div class="st">Renovación anual</div><div class="sd">Informes de cumplimiento, volúmenes de venta y origen de partes.</div></div></div>
+          <div class="mk-note" style="margin-top:6px;">Nuevo ensamblador: 12–18 meses hasta la primera importación autorizada. Cada modelo nuevo requiere una solicitud nueva.</div>
+        </div>
+        <div class="mk-callout">
+          <div class="mk-lbl" style="color:rgba(255,255,255,.45);margin-bottom:4px;">Atajo para APEX</div>
+          <div style="font-size:12px;line-height:1.6;color:rgba(255,255,255,.8);">Alianza con un ensamblador ya registrado (ensamblaje CKD por contrato). <strong style="color:white;">APEX conserva los derechos de distribución y la relación con el OEM</strong>; el socio aporta el registro MEIV, la planta y un permiso COMEX al día. Antes de comprometer volumen hay que validar los plazos de COMEX del socio.</div>
+        </div>
+      </div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+<!-- ═══ SHR META DE PARTICIPACIÓN ═══ -->
+<div class="slide" id="shr">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 3 · Nuestra Propuesta</div><h2>Meta de Participación · Qué Esperan de Nosotros</h2></div>
+      <div class="mk-src">Expectativa de Hero MotoCorp · mercado base ~450,000 unidades/año (AIFEM)</div>
+    </div>
+    <div class="mk-body" style="display:block;padding-top:28px;">
+      <div class="sh-grid">
+        <div class="sh-card s1"><div class="slb">Escenario 1</div><div class="ms">2%</div><div class="un">9,000</div><div class="ul">retails / año</div><div class="mo">750 / mes</div><div class="tk"><div style="width:33%"></div></div><div class="eq">Hoy: nivel de Bajaj (~2%)</div></div>
+        <div class="sh-card s2"><div class="slb">Escenario 2</div><div class="ms">4%</div><div class="un">18,000</div><div class="ul">retails / año</div><div class="mo">1,500 / mes</div><div class="tk"><div style="width:66%"></div></div><div class="eq">Hoy: nivel de Haojue / HJM (~3–4%)</div></div>
+        <div class="sh-card s3"><div class="slb">Escenario 3</div><div class="ms">6%</div><div class="un">27,000</div><div class="ul">retails / año</div><div class="mo">2,250 / mes</div><div class="tk"><div style="width:100%"></div></div><div class="eq">Hoy: por encima de Escuda (~5%)</div></div>
+      </div>
+      <div class="sh-strip">
+        <div><b>~4,500</b><span>motos al año por cada punto de participación</span></div>
+        <div><b>25 → 65 puntos</b><span>para pasar de 2% a 6% al ritmo por punto de la competencia</span></div>
+        <div><b>9% en Colombia</b><span>cuota de Hero en 2025 (83,400 motos)</span></div>
+      </div>
+      <div class="mk-note">Mercado base de ~450,000 unidades/año, en línea con las ventas AIFEM 2025 (524,506) y el cierre estimado de 2026 (430,000–480,000). Participaciones actuales según el estudio de mercado APEX (mayo 2026).</div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+<!-- ═══ BM BENCHMARK PUNTOS DE VENTA ═══ -->
+<div class="slide" id="bm">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 3 · Nuestra Propuesta</div><h2>Benchmark · Puntos de Venta vs. Participación</h2></div>
+      <div class="mk-src">Fuentes: Estudio de Mercado APEX (mayo 2026) · cuotas AIFEM · mercado base ~450,000 unidades</div>
+    </div>
+    <div class="mk-body bm-wrap" style="padding-top:18px;">
+      <div class="mk-card" style="padding:14px 18px;">
+        <div class="bm-hd"><span>Marca</span><span>Puntos de venta</span><span>Puntos</span><span>Cuota</span><span>Motos/mes por punto</span></div>
+        <div class="bm-r"><span class="bn"><span class="lg lg-bera"></span>Bera</span><div class="bt"><div style="width:100.0%"></div></div><span class="bp">200+</span><span class="bs">40–50%</span><span class="bm">84</span></div><div class="bm-r"><span class="bn"><span class="lg lg-ek"></span>Empire Keeway</span><div class="bt"><div style="width:90.0%"></div></div><span class="bp">180+</span><span class="bs">20–25%</span><span class="bm">47</span></div><div class="bm-r"><span class="bn"><span class="lg lg-toro"></span>Motos Toro</span><div class="bt"><div style="width:50.0%"></div></div><span class="bp">100+</span><span class="bs">8–12%</span><span class="bm">37</span></div><div class="bm-r"><span class="bn"><span class="lg lg-ava"></span>AVA Motos</span><div class="bt"><div style="width:50.0%"></div></div><span class="bp">100+</span><span class="bs">~8%</span><span class="bm">30</span></div><div class="bm-r"><span class="bn"><span class="lg lg-escuda"></span>Escuda</span><div class="bt"><div style="width:21.0%"></div></div><span class="bp">42</span><span class="bs">~5%</span><span class="bm">45</span></div><div class="bm-r"><span class="bn"><span class="lg lg-yamaha"></span>Yamaha</span><div class="bt"><div style="width:12.0%"></div></div><span class="bp">24+</span><span class="bs">2–3%</span><span class="bm">39</span></div><div class="bm-r"><span class="bn"><span class="lg lg-haojue"></span>Haojue / HJM</span><div class="bt"><div style="width:6.2%"></div></div><span class="bp">~10–15</span><span class="bs">3–4%</span><span class="bm">105</span></div><div class="bm-r"><span class="bn"><span class="lg lg-tvs"></span>TVS Motor</span><div class="bt"><div style="width:4.5%"></div></div><span class="bp">9</span><span class="bs">~3%</span><span class="bm">125</span></div><div class="bm-r"><span class="bn"><span class="lg lg-bajaj"></span>Bajaj</span><div class="bt"><div style="width:3.0%"></div></div><span class="bp">~6</span><span class="bs">~2%</span><span class="bm">125</span></div><div class="bm-r"><span class="bn"><span class="lg"></span>Suzuki</span><div class="bt"><div style="width:0.0%"></div></div><span class="bp">limitada</span><span class="bs">~1%</span><span class="bm">n/d</span></div>
+        <div class="bm-sep">Ruta propuesta para Hero</div>
+        <div class="bm-r bm-h"><span class="bn"><span class="lg lg-hero c"></span>Hero · Año 1</span><div class="bt"><div style="width:12.5%"></div></div><span class="bp">25</span><span class="bs">2%</span><span class="bm">30</span></div><div class="bm-r bm-h"><span class="bn"><span class="lg lg-hero c"></span>Hero · Año 2</span><div class="bt"><div style="width:22.5%"></div></div><span class="bp">45</span><span class="bs">4%</span><span class="bm">33</span></div><div class="bm-r bm-h"><span class="bn"><span class="lg lg-hero c"></span>Hero · Año 3</span><div class="bt"><div style="width:32.5%"></div></div><span class="bp">65</span><span class="bs">6%</span><span class="bm">35</span></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div class="mk-card">
+          <div class="mk-lbl">Composición de la red Hero</div>
+          <div class="bm-lg"><span><i style="background:#B26A00"></i>Propias</span><span><i style="background:#0D1E3A"></i>2 marcas</span><span><i style="background:#3A5A8C"></i>Multimarca</span><span><i style="background:#7C93B8"></i>Retailers</span></div>
+          <div class="bm-yl"><span>Año 1</span><span>25 puntos</span></div><div class="bm-st"><div style="width:4.6%;background:#B26A00">3</div><div style="width:9.2%;background:#0D1E3A">6</div><div style="width:15.4%;background:#3A5A8C">10</div><div style="width:9.2%;background:#7C93B8">6</div></div><div class="bm-yl"><span>Año 2</span><span>45 puntos</span></div><div class="bm-st"><div style="width:6.2%;background:#B26A00">4</div><div style="width:18.5%;background:#0D1E3A">12</div><div style="width:27.7%;background:#3A5A8C">18</div><div style="width:16.9%;background:#7C93B8">11</div></div><div class="bm-yl"><span>Año 3</span><span>65 puntos</span></div><div class="bm-st"><div style="width:7.7%;background:#B26A00">5</div><div style="width:24.6%;background:#0D1E3A">16</div><div style="width:36.9%;background:#3A5A8C">24</div><div style="width:30.8%;background:#7C93B8">20</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+<!-- ═══ SP PORTAFOLIO ═══ -->
+<div class="slide" id="sp">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 3 · Nuestra Propuesta</div><h2>Portafolio Propuesto · Hero vs. la Competencia</h2></div>
+      <div class="mk-src">Fuentes: Estudio de Mercado APEX (abr–may 2026) · Hero MotoCorp · TVS Motor · AIFEM</div>
+    </div>
+    <div class="mk-body" style="display:block;">
+      <table class="pf-tbl">
+        <thead><tr><th class="logo" style="width:36%"><span class="lg c lg-hero" style="width:72px"></span>propuesto</th><th class="logo" style="width:16%"><span class="lg c lg-tvs"></span></th><th class="logo" style="width:16%"><span class="lg c lg-yamaha"></span></th><th class="logo" style="width:17%"><span class="lg c lg-honda" style="width:60px;height:38px"></span></th><th class="logo" style="width:16%"><span class="lg c lg-bera"></span></th></tr></thead>
+        <tbody>
+        <tr><td class="hm"><div class="hmw"><img src="assets/m_xpulse.png" alt=""><div><b>Xpulse 150</b><span>150 cc · doble propósito · nueva, lista en 2–3 meses</span></div></div></td><td class="cp"><b>Apache RTX 300*</b></td><td class="cp"><b>XTZ</b></td><td class="cp"><b>XR150L</b></td><td class="cp"><b>DT 200 RR</b></td></tr>
+        <tr><td class="hm"><div class="hmw"><img src="assets/m_eco.png" alt=""><div><b>Eco 150</b><span>150 cc · trabajo y versión premium</span></div></div></td><td class="cp"><b>HLX / TRAK 150</b></td><td class="cp"><b>YBR 125*</b></td><td class="cp"><b>CB125F</b></td><td class="cp"><b>BRF 150</b></td></tr>
+        <tr><td class="hm"><div class="hmw"><img src="assets/m_hunk160.png" alt=""><div><b>Hunk 160R</b><span>160 cc · naked urbana</span></div></div></td><td class="cp"><b>Apache RTR 160 4V</b></td><td class="cp"><b>FZ 150</b></td><td class="cp"><b>CB160F</b></td><td class="cp"><b>BRF Azul 150</b></td></tr>
+        <tr><td class="hm"><div class="hmw"><img src="assets/m_hunk250.png" alt=""><div><b>Hunk 250</b><span>250 cc · premium · margen de marca</span></div></div></td><td class="cp"><b>Apache RTR 200 4V</b></td><td class="cp"><b>FZ 25</b></td><td class="cp"><b>CB190R</b></td><td class="cp"><b>GR 250*</b></td></tr>
+        </tbody>
+      </table>
+      <div style="font-size:10px;color:var(--grey-soft);margin-top:4px;">* Equivalente más cercano disponible; por validar.</div>
+      <div class="pf-alert"><strong>El arancel de 35% define el valor de transferencia.</strong> La referencia local en 150 cc ronda ~$1,300 al público. Para llegar ahí, el valor de transferencia (kit CKD / unidad) que Hero fije debe quedar en torno a precio objetivo ÷ 1.35. Pendiente: precios Hero por modelo y precios de TVS y Yamaha en Venezuela.</div>
+      
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+<!-- ═══ SPL LÓGICA DEL PORTAFOLIO ═══ -->
+<div class="slide" id="spl">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 3 · Nuestra Propuesta</div><h2>Por Qué Estos 4 Modelos</h2></div>
+      <div class="mk-src">Fuentes: Estudio de Mercado APEX · Hero Colombia · AIFEM</div>
+    </div>
+    <div class="mk-body pl-wrap" style="padding-top:20px;">
+      <div class="mk-card" style="padding:6px 20px;">
+        <div class="pl-pt"><div class="n">1</div><div><h4>El 150 cc es donde se vende</h4><p>Bera compite en 150 cc entre $1,070 y $1,120, y Honda, Yamaha y TVS fijan la referencia. Eco 150 y Hunk 160R van de frente.</p></div></div>
+        <div class="pl-pt"><div class="n">2</div><div><h4>Cubre trabajo, ciudad y aventura</h4><p>Eco 150 para trabajo, Hunk 160R para ciudad, Xpulse 150 para doble propósito y Hunk 250 como premium que aporta rentabilidad.</p></div></div>
+        <div class="pl-pt"><div class="n">3</div><div><h4>Prima moderada, sostenida por la garantía</h4><p>En Colombia Hero cobra 0–49% más que Bera. Aquí, 5 años de garantía justifica la diferencia.</p></div></div>
+        <div class="pl-pt"><div class="n">4</div><div><h4>Novedad desde el primer año</h4><p>Xpulse 150 llega en 2–3 meses, a tiempo para el lanzamiento. Con 4 modelos la homologación cuesta $5–15 mil cada uno.</p></div></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div class="mk-card">
+          <div class="mk-lbl">Mezcla de ventas esperada</div>
+          <div class="pl-mix"><div style="width:40%;background:#0D1E3A">40%</div><div style="width:30%;background:#3A5A8C">30%</div><div style="width:20%;background:#7C93B8">20%</div><div style="width:10%;background:#B26A00">10%</div></div>
+          <div class="pl-lg"><span><i style="background:#0D1E3A"></i>Eco 150</span><span><i style="background:#3A5A8C"></i>Hunk 160R</span><span><i style="background:#7C93B8"></i>Xpulse 150</span><span><i style="background:#B26A00"></i>Hunk 250</span></div>
+        </div>
+        <div class="mk-card">
+          <div class="mk-lbl">Costo de homologación · total</div>
+          <div class="pl-cmp"><div><b class="g">$20–60K</b><span>4 modelos</span></div><div><b>$50–150K</b><span>10 modelos</span></div></div>
+        </div>
+      </div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+
+<!-- ═══ S6 ESTRATEGIA ═══ -->
+<div class="slide" id="s6">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 3 · Estrategia</div><h2>Mercadeo &amp; Distribución</h2></div>
+      <div class="mk-src">Garantía líder · red por segmentos · financiamiento desde el día 1</div>
+    </div>
+    <div class="st-body">
+      <div class="q4 q4b">
+        <div class="st-card q">
+          <div class="mk-lbl">01 · Garantía</div>
+          <div class="st-big">5 años</div><div class="st-sub">La garantía más larga del mercado</div>
+          <div class="gw-r h"><b>Hero</b><div class="t"><div style="width:100%"></div></div><span>60</span></div>
+          <div class="gw-r"><b>TVS</b><div class="t"><div style="width:60%"></div></div><span>36</span></div>
+          <div class="gw-r"><b>EK</b><div class="t"><div style="width:40%"></div></div><span>24</span></div>
+          <div class="gw-r"><b>Bajaj</b><div class="t"><div style="width:40%"></div></div><span>24</span></div>
+          <div class="gw-r"><b>Bera · Toro</b><div class="t"><div style="width:20%"></div></div><span>12</span></div>
+          <div class="gw-r"><b>AVA</b><div class="t"><div style="width:20%"></div></div><span>12</span></div>
+          <div class="q-f">Meses de garantía</div>
+        </div>
+        <div class="st-card q" style="align-items:center;text-align:center;">
+          <div class="mk-lbl" style="align-self:flex-start;">02 · Financiamiento</div>
+          <div style="margin:12px 0 10px;"><span class="lgx lg-avanza" style="width:160px;height:50px;display:block;margin:0 auto;"></span></div>
+          <div class="st-t" style="font-size:20px;">No dependemos de terceros</div>
+          <div class="q-tag">Hero Plan</div>
+          <p class="q-p" style="margin:4px 0 0;">Financiamiento propio y un brazo de vanguardia, con la última tecnología y la flexibilidad para diseñar crédito a la medida de la marca Hero.</p>
+          <div class="q-hr"></div>
+          <div class="q-tag">Hero Card</div>
+          <p class="q-p" style="margin:4px 0 0;">Partners institucionales con quienes hemos trabajado toda la vida y con todas las marcas que hemos representado, para ejecutar la tarjeta Hero y otras estrategias de crédito e impulso de la marca.</p>
+        </div>
+        <div class="st-card q">
+          <div class="mk-lbl">03 · Red APEX</div>
+          <div class="hub hub4">
+            <svg class="hub-l" viewBox="0 0 260 270"><g stroke="#C9D2E3" stroke-width="2" stroke-dasharray="4 4"><path d="M105 105 62 62M155 105 198 62M105 165 62 208M155 165 198 208"/></g></svg>
+            <div class="hub-c"><img src="assets/apex_trim.png" alt="APEX"></div>
+            <div class="hub-n n1"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#0D1E3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19 24 8l18 11z"/><path d="M10 22v14M19 22v14M29 22v14M38 22v14"/><path d="M6 40h36M8 36h32"/></svg><b>Bancos e institucionales</b></div>
+            <div class="hub-n n2"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#0D1E3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="14" r="5"/><circle cx="33" cy="14" r="5"/><path d="M6 36v-5a7 7 0 0 1 7-7h4M42 36v-5a7 7 0 0 0-7-7h-4"/><rect x="16" y="27" width="16" height="12" rx="2"/><path d="M21 27v-3h6v3M16 32h16"/></svg><b>Inversionistas calificados</b></div>
+            <div class="hub-n n4"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#0D1E3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 9 8h30l3 10"/><path d="M6 18c0 3 3 5 6 5s6-2 6-5c0 3 3 5 6 5s6-2 6-5c0 3 3 5 6 5s6-2 6-5"/><path d="M9 23v17h30V23"/><path d="M20 40V30h8v10"/></svg><b>Operadores retail</b></div>
+            <div class="hub-n n5"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#0D1E3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5v5M24 10c-7 0-12 4-12 9h24c0-5-5-9-12-9z"/><path d="M8 22h32M11 25v13M19 25v13M29 25v13M37 25v13"/><path d="M6 41h36M9 38h30"/></svg><b>Regulación y gobierno</b></div>
+          </div>
+        </div>
+        <div class="st-card q">
+          <div class="mk-lbl">04 · Posicionamiento</div>
+          <div class="pos">
+            <div class="pos-i"><span class="n">Japonés</span><small>Premium · caro</small></div>
+            <div class="pos-l"></div>
+            <div class="pos-i"><span class="n hero">Hero MotoCorp</span><small>Calidad OEM · precio accesible · 5 años</small></div>
+            <div class="pos-l"></div>
+            <div class="pos-i"><span class="n">Chino genérico</span><small>Barato · garantía de 1 año</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <span class="pg"></span>
+  </div>
+</div>
+
+
+<!-- ═══ FIN FINANCIAMIENTO ═══ -->
+<div class="slide" id="fin">
+  <div class="slide-inner">
+    <div class="navy-bar">
+      <div><div class="tag tag-ghost" style="margin-bottom:5px;">Parte 3 · Nuestra Propuesta</div><h2>Financiamiento · Hero Plan y Hero Card</h2></div>
+    </div>
+    <div class="fn-body">
+      <div class="fn-half">
+        <div class="fn-top"><span class="lg c lg-avanza" style="width:150px;height:44px;margin:0"></span></div>
+        <div class="fn-vis">
+          <div class="ph"><div class="ph-n"></div>
+            <div class="ph-s"><span>9:41</span><span>●●● ▮</span></div>
+            <div class="ph-h"><span class="lg c lg-avanza" style="width:58px;height:17px;margin:0"></span><em>PORTAL DE CLIENTES</em></div>
+            <div class="ph-c"><div class="ph-top"><span class="lg c lg-hero" style="width:54px;height:20px;margin:0"></span><div><div class="ph-l">SU FINANCIAMIENTO</div><b>Hunk 160R</b></div></div>
+              <div class="ph-img"></div>
+              <div class="ph-bar"><u></u></div><div class="ph-l">5 de 12 cuotas · $118 al mes · próxima 15 ene</div></div>
+            <div class="ph-p"><div class="ph-l">PAGOS HECHOS</div><div class="ph-pr"><i>✓</i><span>15 ago 2026</span><b>$118</b></div><div class="ph-pr"><i>✓</i><span>15 sep 2026</span><b>$118</b></div><div class="ph-pr"><i>✓</i><span>15 oct 2026</span><b>$118</b></div><div class="ph-pr"><i>✓</i><span>15 nov 2026</span><b>$118</b></div><div class="ph-pr"><i>✓</i><span>15 dic 2026</span><b>$118</b></div></div>
+            <div class="ph-w">Garantía Hero · 5 años · Estado: Al día</div>
+            <div class="ph-btn">Pagar cuota</div></div>
+        </div>
+        <div class="fn-name"><span class="lg c lg-hero" style="width:110px;height:40px;margin:0"></span><b>PLAN</b></div>
+        <p class="fn-p">Financiamiento 100% digital, con condiciones preferenciales bajo la marca Hero, capitalizado y manejado con la infraestructura de Avanza.</p>
+      </div>
+      <div class="fn-div"></div>
+      <div class="fn-half">
+        <div class="fn-top fn-t2">Banca &amp; fondos aliados</div>
+        <div class="fn-vis">
+          <div class="cc"><div class="cc-t"><b>BANESCO</b><span>Banco Universal</span></div><div class="cc-chip"></div><div class="cc-num">••••  ••••  ••••  2026</div>
+            <div class="cc-b"><div><small>TITULAR</small><br>JOSÉ LEÓN PADILLA</div><div class="cc-v">VISA</div></div>
+            <div class="cc-h"><span class="lg c lg-hero" style="width:70px;height:26px;margin:0"></span></div></div>
+        </div>
+        <div class="fn-name"><span class="lg c lg-hero" style="width:110px;height:40px;margin:0"></span><b>CARD</b></div>
+        <p class="fn-p">Tarjeta de crédito con marca Hero, emitida con nuestros aliados institucionales: beneficios en compras Hero y visibilidad de marca en todas partes.</p>
+      </div>
+    </div>
+    
+    <span class="pg"></span>
+  </div>
+</div>
+
+<!-- ═══ S7 CLOSE ═══ -->
+<div class="slide" id="s7">
+  <div class="left">
+    <div style="height:28px;"></div>
+    <h2>The Time<br>Is Now.<br><em>Right Market.<br>Right Moment.<br>Right Partner.</em></h2>
+  </div>
+  <div class="right" style="padding:0 70px 0 60px;align-items:flex-start;">
+    <p class="cl-lead">Ningún otro socio reúne todo esto.</p>
+    <p class="cl-p">Un <b>brazo de financiamiento</b> propio, innovador, flexible, fuerte y dedicado a impulsar la marca con un carácter cercano a exclusivo. Una <b>red de empresarios</b> reconocidos lista para ejecutar y hacer crecer el mandato con total facilidad y escala. Conocimiento profundo de la <b>regulación y de los interiores de las instituciones de gobierno y aduana</b>. Relaciones de toda la vida con <b>bancos e instituciones</b>. Y sobre todo eso, más de 50 años de trayectoria con mandatos OEM de primer nivel. No traemos solo experiencia: traemos la <b>infraestructura completa</b> para ejecutar.</p>
+  </div>
+  <img src="assets/img_b61194b4f8.png" alt="Grupo APEX Americas" style="position:absolute;bottom:42px;right:44px;max-width:150px;object-fit:contain;opacity:.7;">
+  <div class="bottom">Grupo APEX Americas &nbsp;·&nbsp; Confidencial &nbsp;·&nbsp; Junio 2026</div>
+  <span class="pg">08 / 08</span>
+</div>
+
+</div></div>
+<div id="controls">
+  <button onclick="nav(-1)">&#8592; Anterior</button>
+  <span id="slide-counter">1 / 7</span>
+  <button onclick="nav(1)">Siguiente &#8594;</button>
+</div>
+<script>
+  const slides=document.querySelectorAll('#slides-wrapper > .slide');
+  let cur=0,tot=slides.length;
+  const idx={};slides.forEach((s,i)=>{idx[s.id]=i;});
+  const pad=n=>String(n).padStart(2,'0');
+  slides.forEach((s,i)=>{const p=s.querySelector('.pg');if(p)p.textContent=pad(i+1)+' / '+pad(tot);});
+  document.querySelectorAll('[data-pg]').forEach(e=>{e.textContent='p. '+pad(idx[e.dataset.pg]+1);});
+  function scale(){const w=document.getElementById('slides-wrapper');const sx=window.innerWidth/1280,sy=(window.innerHeight-64)/720;w.style.transform=`scale(${Math.min(sx,sy)*.97})`;}
+  function show(i){slides[cur].classList.remove('active');cur=(i+tot)%tot;slides[cur].classList.add('active');document.getElementById('slide-counter').textContent=`${cur+1} / ${tot}`;}
+  function nav(d){show(cur+d);}
+  document.querySelectorAll('[data-go]').forEach(e=>e.addEventListener('click',()=>show(idx[e.dataset.go])));
+  document.getElementById('slide-counter').textContent=`1 / ${tot}`;
+  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown')nav(1);if(e.key==='ArrowLeft'||e.key==='ArrowUp')nav(-1);});
+  window.addEventListener('resize',scale);scale();
+</script>
+<button id="lang-btn" type="button" title="Language / Idioma">ES | EN</button>
+<script>
+(function(){
+var D={"Documento Confidencial": "Confidential Document", "Acceder": "Enter", "Confidencial · Solo Uso Interno": "Confidential · Internal Use Only", "Propuesta de": "Distribution", "Distribución": "Proposal", "Hero MotoCorp · Venezuela, Centro América & el Caribe": "Hero MotoCorp · Venezuela, Central America & the Caribbean", "Mercados objetivo": "Target markets", "Venezuela · Centro América · Caribe": "Venezuela · Central America · Caribbean", "Fecha": "Date", "Junio 2026": "June 2026", "Clasificación": "Classification", "Confidencial": "Confidential", "Estructura de la Propuesta": "Proposal Structure", "Tres partes:": "Three parts:", "quiénes somos": "who we are", "y nuestra experiencia en el sector, cómo": "and our experience in the sector, how we", "entendemos el mercado venezolano": "understand the Venezuelan market", ", y nuestra": ", and our", "propuesta de distribución": "distribution proposal", "para Hero MotoCorp.": "for Hero MotoCorp.", "Parte 1 — Quiénes Somos": "Part 1 — Who We Are", "Estructura Corporativa": "Corporate Structure", "Organigrama Propuesto": "Proposed Org Chart", "Fortalezas & Propuesta de Valor": "Strengths & Value Proposition", "Parte 2 — Entendimiento del Mercado Venezolano": "Part 2 — Understanding the Venezuelan Market", "Venezuela 2026 · Reapertura & Mercado Virgen": "Venezuela 2026 · Reopening & Untapped Market", "Mercado Venezolano · Tamaño & Estructura": "Venezuelan Market · Size & Structure", "Oportunidad de Entrada & Brecha Competitiva": "Entry Opportunity & Competitive Gap", "Marco Regulatorio · Importación & Ensamblaje": "Regulatory Framework · Import & Assembly", "Parte 3 — Nuestra Propuesta": "Part 3 — Our Proposal", "Meta de Participación de Mercado": "Market Share Target", "Benchmark de Puntos de Venta": "Points-of-Sale Benchmark", "Portafolio Propuesto & Efecto Arancel": "Proposed Portfolio & Tariff Effect", "Lógica del Portafolio": "Portfolio Logic", "Estrategia de Mercadeo & Distribución": "Marketing & Distribution Strategy", "Parte 1 · Quiénes Somos": "Part 1 · Who We Are", "Entidad constituida por MAG, Baikal y APAMO (33% cada uno) · Mandato de distribución exclusiva de Hero MotoCorp en Venezuela, Centro América & el Caribe": "Entity formed by MAG, Baikal and APAMO (33% each) · Exclusive Hero MotoCorp distribution mandate in Venezuela, Central America & the Caribbean", "MAG · Operaciones Venezuela": "MAG · Venezuela Operations", "Más de cinco décadas gestionando 14 franquicias de los principales fabricantes globales. Red de 9 entidades activas con infraestructura certificada OEM lista para activar el mandato Hero desde el día uno.": "Over five decades managing 14 franchises of the world's leading manufacturers. A network of 9 active entities with OEM-certified infrastructure ready to activate the Hero mandate from day one.", "BAIKAL · Retail & Flotas": "BAIKAL · Retail & Fleets", "Baikal atiende tanto la venta al retail como de flotas, con base en la experiencia corporativa en el sector adquirida principalmente en GM y Goodyear durante múltiples años.": "Baikal serves both retail and fleet sales, building on corporate experience in the sector gained mainly at GM and Goodyear over many years.", "Químicos": "Chemicals", "Centro América": "Central America", "Frameworks LATAM": "LATAM Frameworks", "APAMO · Excelencia en Distribución": "APAMO · Distribution Excellence", "Experiencia operativa en distribución de múltiples verticales a través de Centro América. Conocimiento profundo de los marcos geopolíticos y regulatorios complejos de la región latinoamericana.": "Operating experience in distribution across multiple verticals throughout Central America. Deep knowledge of the complex geopolitical and regulatory frameworks of the Latin American region.", "Parte 1 · Estructura Organizacional": "Part 1 · Organizational Structure", "Grupo APEX Americas — Organigrama Propuesto": "Grupo APEX Americas — Proposed Org Chart", "Estructura diseñada para la gestión del mandato Hero MotoCorp en Venezuela": "Structure designed to manage the Hero MotoCorp mandate in Venezuela", "Junta Directiva": "Board of Directors", "MAG · BAIKAL · APAMO (33% c/u)": "MAG · BAIKAL · APAMO (33% each)", "Co-Presidente": "Co-President", "Importación, Registro y Regulación": "Import, Registration & Regulation", "Desarrollo Comercial": "Commercial Development", "Finanzas y Estrategia": "Finance & Strategy", "Dirección de Ventas B2B": "B2B Sales Management", "Flotas · Delivery · Corporativo": "Fleets · Delivery · Corporate", "Desarrollo de Red": "Network Development", "Dealers · Retailers · Inversores": "Dealers · Retailers · Investors", "Marca & Mercadeo": "Brand & Marketing", "Hero Brand · Digital · Campañas": "Hero Brand · Digital · Campaigns", "Repuestos & Postventa": "Parts & Aftersales", "Parts · Garantías · Servicio Técnico": "Parts · Warranty · Technical Service", "Finanzas & Financiamiento": "Finance & Financing", "Avanza · Operaciones": "Avanza · Operations", "Gerentes de Ciudad — In-Country Managers": "City Managers — In-Country Managers", "Dtto. Capital": "Capital District", "+ Expansión": "+ Expansion", "Año 2–3": "Year 2–3", "Equipo Operativo por Ciudad — 2 a 3 personas en fase inicial, escala con volumen": "Operating Team per City — 2 to 3 people at launch, scales with volume", "Ejecutivo de Ventas B2B": "B2B Sales Executive", "Cierre de cuentas de flotas, cooperativas de delivery y clientes corporativos. Principal generador de volumen en fase inicial. Reporta al Gerente de Ciudad.": "Closes fleet, delivery-cooperative and corporate accounts. Main volume driver at launch. Reports to the City Manager.", "Ejecutivo de Ventas Retail & Red": "Retail & Network Sales Executive", "Gestión de dealers unimarca, concesionarios multimarca y cadenas retail multidepartamento en su ciudad. Responsable del crecimiento del Canal B y Canal C localmente.": "Manages single-brand dealers, multi-brand dealerships and multi-department retail chains in their city. Responsible for growing Channel B and Channel C locally.", "Técnico de Servicio & Garantías": "Service & Warranty Technician", "Gestión de postventa, garantías Hero y soporte técnico a la red de dealers y clientes finales. Rol crítico dado que la garantía de 5 años es argumento central de venta.": "Manages aftersales, Hero warranties and technical support for the dealer network and end customers. Critical role, since the 5-year warranty is a core selling argument.", "Parte 1 · Fortalezas Clave": "Part 1 · Key Strengths", "Propuesta de Valor · Por Qué Grupo APEX": "Value Proposition · Why Grupo APEX", "Operadores Venezolanos con Dominio Nacional": "Venezuelan Operators with National Reach", "Más de 50 años operando en todos los estados de Venezuela. Conocemos el tejido comercial, fiscal y legal de cada región como operadores nativos — no como extranjeros adaptando modelos foráneos. Una ventaja que no se compra ni se replica en el corto plazo.": "Over 50 years operating in every state of Venezuela. We know the commercial, tax and legal fabric of each region as native operators — not as outsiders adapting foreign models. An advantage that cannot be bought or replicated in the short term.", "Presencia probada en todos los estados · Red comercial nacional": "Proven presence in every state · National commercial network", "Excelencia Operativa en Entornos Complejos": "Operational Excellence in Complex Environments", "Operamos sin interrupción a través de ciclos económicos, marcos regulatorios cambiantes y contextos geopolíticos desafiantes en Venezuela y Centro América — incluyendo la entrega puntual de productos de alta sensibilidad como insumos médicos hospitalarios. Nuestra capacidad de ejecución en entornos adversos es un activo diferenciador.": "We operate without interruption through economic cycles, shifting regulatory frameworks and challenging geopolitical contexts in Venezuela and Central America — including on-time delivery of highly sensitive products such as hospital medical supplies. Our ability to execute in adverse environments is a differentiating asset.", "Continuidad operativa · Entrega puntual · Logística crítica demostrada": "Operational continuity · On-time delivery · Proven critical logistics", "Cumplimiento OEM con los Fabricantes más Exigentes del Mundo": "OEM Compliance with the World's Most Demanding Manufacturers", "Durante más de 50 años, MAG ha cumplido sin excepción los estándares de reporte, auditoría, calidad y volúmenes de Toyota, Ford, Stellantis, Chrysler, Chevrolet, GM, Navistar, Suzuki, Jeep, Dodge, Mercedes-Benz, Isuzu, Nissan y Hyundai. Baikal suma el mismo cumplimiento con Yamaha Motorcycles, Suzuki Motorcycles, Suzuki Nautical, Yamaha Nautical y Mercury Nautical. Esto habla por sí solo de la seriedad del grupo para sostener el mandato Hero.": "For more than 50 years, MAG has met without exception the reporting, audit, quality and volume standards of Toyota, Ford, Stellantis, Chrysler, Chevrolet, GM, Navistar, Suzuki, Jeep, Dodge, Mercedes-Benz, Isuzu, Nissan and Hyundai. Baikal adds the same compliance with Yamaha Motorcycles, Suzuki Motorcycles, Suzuki Nautical, Yamaha Nautical and Mercury Nautical. This speaks for itself about the group's seriousness in sustaining the Hero mandate.", "14 franquicias OEM (MAG) + 5 marcas (Baikal) · Auditorías superadas": "14 OEM franchises (MAG) + 5 brands (Baikal) · Audits passed", "Solvencia Financiera": "Financial Strength", "APEX cuenta con los estados financieros que respaldan cómodamente este mandato y su crecimiento progresivo con nuestros socios. La capacidad de sostener 14 franquicias de fabricantes globales durante décadas es la prueba más directa de la solidez financiera del grupo para comprometerse con Hero a largo plazo.": "APEX has the financial statements that comfortably support this mandate and its progressive growth with our partners. The ability to sustain 14 global manufacturer franchises for decades is the most direct proof of the group's financial strength to commit to Hero over the long term.", "Estados financieros disponibles · Crecimiento progresivo con socios": "Financial statements available · Progressive growth with partners", "Infraestructura de Financiamiento": "Financing Infrastructure", "Con": "With", "— nuestra plataforma digital de financiamiento — ofreceremos tasas competitivas, plazos flexibles y aprobaciones más rápidas que el sistema bancario, potenciando la accesibilidad del producto Hero sin depender de terceros.": "— our digital financing platform — we will offer competitive rates, flexible terms and faster approvals than the banking system, boosting accessibility of the Hero product without depending on third parties.", "Avanza · Financiamiento 100% digital": "Avanza · 100% digital financing", "Red de Inversionistas Locales de Alto Calibre": "High-Caliber Local Investor Network", "Aportamos acceso a empresarios venezolanos reconocidos que toman el mandato de construir la red regional bajo APEX. Esta red tiene un valor monetario real. Adicionalmente, permite que la inversión de Hero sea más liviana y hace posible algo inusual en Venezuela:": "We bring access to recognized Venezuelan entrepreneurs who take on the mandate of building the regional network under APEX. This network has real monetary value. It also makes Hero's investment lighter and enables something unusual in Venezuela:", "concesionarios de marca única": "single-brand dealerships", "— un estándar que el mercado local no ofrece hoy.": "— a standard the local market does not offer today.", "Red activa · Inversión Hero más eficiente · Single-brand dealers en Venezuela": "Active network · More efficient Hero investment · Single-brand dealers in Venezuela", "Parte 2 · Entendimiento del Mercado": "Part 2 · Understanding the Market", "De potencia petrolera a mercado reabierto": "From oil superpower to reopened market", "Fuentes: BBC Mundo, El Comercio, La Tercera, UPI, CNBC, FMI, Cavenez, Sudeban, El Colombiano": "Sources: BBC Mundo, El Comercio, La Tercera, UPI, CNBC, IMF, Cavenez, Sudeban, El Colombiano", "Hasta 1998": "Until 1998", "Potencia petrolera": "Oil superpower", "3.2M barriles al día y el mayor PIB per cápita de Latinoamérica.": "3.2M barrels a day and the highest GDP per capita in Latin America.", "Control estatal": "State control", "Nacionalizaciones, controles y dependencia casi total del crudo.": "Nationalizations, controls and near-total dependence on crude.", "Colapso": "Collapse", "El PIB cae ~70% desde 2013; 8M+ venezolanos emigran. La producción baja a ~0.5M bpd.": "GDP falls ~70% since 2013; 8M+ Venezuelans emigrate. Output drops to ~0.5M bpd.", "Sanciones y aislamiento": "Sanctions and isolation", "GM sale (planta expropiada, 2017). Sanciones petroleras desde 2019. En 2018 se venden ~1,000 vehículos.": "GM exits (plant expropriated, 2017). Oil sanctions since 2019. In 2018 only ~1,000 vehicles are sold.", "3 ene 2026": "Jan 3, 2026", "Transición política": "Political transition", "Captura de Maduro y gobierno interino. Se abre la economía.": "Maduro captured and an interim government takes over. The economy opens up.", "Reapertura": "Reopening", "Fondos desbloqueados (~US$5 mil M), sanciones aliviadas y marcas que regresan.": "Funds unfrozen (~US$5B), sanctions eased and brands returning.", "Crecimiento del PIB 2026": "2026 GDP growth", "FMI 4% · Gobierno 6.5%": "IMF 4% · Government 6.5%", "Crédito bancario, interanual": "Bank credit, year over year", "US$4.4 mil M · oct-2026": "US$4.4B · Oct 2026", "Vehículos nuevos en 2026e": "New vehicles in 2026e", "Cavenez · vs ~1K en 2018": "Cavenez · vs ~1K in 2018", "Empresas que vuelven o exploran": "Companies returning or exploring", "Energía, consumo, retail, autos": "Energy, consumer, retail, autos", "Dólar": "Dollar", "Economía dolarizada de facto, con planes de dolarizar oficialmente en los próximos 24 meses.": "De facto dollarized economy, with plans to officially dollarize within the next 24 months.", "Un mercado virgen, con las marcas volviendo": "An untapped market, with brands returning", "Fuentes: Cavenez, Favenpa, EFE, Bloomberg Línea, Motor.com.co, FashionNetwork, El Diario": "Sources: Cavenez, Favenpa, EFE, Bloomberg Línea, Motor.com.co, FashionNetwork, El Diario", "Vehículos nuevos vendidos en Venezuela · unidades": "New vehicles sold in Venezuela · units", "2026: 57,172 unidades vendidas a noviembre (+48%, el mayor volumen desde 2013); cierre estimado por Cavenez >64,000. Zona rayada = proyección.": "2026: 57,172 units sold through November (+48%, the highest volume since 2013); year-end estimate by Cavenez >64,000. Hatched area = projection.", "Las marcas ya están volviendo": "Brands are already returning", "Autos · ya operan": "Cars · already operating", "(envíos tras 11 años)": "(shipments resumed after 11 years)", "Evalúan su regreso": "Evaluating a return", "prepara oferta para volver": "preparing an offer to return", "Marcas icónicas de EE. UU.": "Iconic U.S. brands", "en conversaciones": "in talks", "Retail y consumo": "Retail and consumer", "regresó": "is back", "abre 2.ª tienda (nov-26)": "opens 2nd store (Nov-26)", "64 aperturas en 2025 · ~40 previstas en 2026": "64 openings in 2025 · ~40 planned in 2026", "Motos": "Motorcycles", "lanza marca vía Empire Keeway (nov-26)": "launches brand via Empire Keeway (Nov-26)", "marcas nuevas de vehículos en 7 meses de 2026": "new vehicle brands in the first 7 months of 2026", "marcas activas afiliadas a Cavenez": "active brands affiliated with Cavenez", "del PIB es el crédito bancario: todo por financiar": "of GDP is bank credit: everything left to finance", "Fuentes: Estudio de Mercado APEX (mayo 2026) · AIFEM vía boletines regionales ANDI (dic-2025, sep-2026)": "Sources: APEX Market Study (May 2026) · AIFEM via regional ANDI bulletins (Dec-2025, Sep-2026)", "Participación de mercado estimada por marca · 2025": "Estimated market share by brand · 2025", "Bera y Empire Keeway concentran ~60–75% del mercado — y Hero no está en él": "Bera and Empire Keeway hold ~60–75% of the market — and Hero is not in it", "Marca": "Brand", "Part. est.": "Est. share", "Puntos": "Points", "0% · AUSENTE": "0% · ABSENT", "Participaciones estimadas por el estudio de mercado APEX (mayo 2026), previas a la caída de ventas de 2026. Resto de marcas (MD Haojin, Kawasaki, Suzuki, CFMOTO, QJMotor, VOGE, KAYO, Kadi, Forza, Vento y otras) con menos de ~3% cada una.": "Shares estimated by the APEX market study (May 2026), prior to the 2026 sales drop. Other brands (MD Haojin, Kawasaki, Suzuki, CFMOTO, QJMotor, VOGE, KAYO, Kadi, Forza, Vento and others) with less than ~3% each.", "Ventas anuales · ensambladores AIFEM (unidades)": "Annual sales · AIFEM assemblers (units)", "ene–sep 26": "Jan–Sep 26", "El mercado se duplicó en 2024 y se contrajo desde 2025: arancel de 35%, permiso COMEX y trabas aduaneras encarecieron la moto. *2023 = producción estimada. **vs. ene–sep 2025 (451,880).": "The market doubled in 2024 and has contracted since 2025: the 35% tariff, COMEX permit and customs delays made motorcycles more expensive. *2023 = estimated output. **vs. Jan–Sep 2025 (451,880).", "Parque registrado (INTT 2024): delivery, mototaxi y transporte personal": "Registered fleet (INTT 2024): delivery, moto-taxi and personal transport", "Motos de origen chino": "Chinese-origin motorcycles", "Unidades ensambladas localmente en CKD (AIFEM)": "Units assembled locally as CKD (AIFEM)", "Redes 3S nacionales de un OEM indio": "National 3S networks of an Indian OEM", "Hero MotoCorp en Venezuela": "Hero MotoCorp in Venezuela", "Sin distribuidor, sin registro MEIV y sin red 3S.": "No distributor, no MEIV registration and no 3S network.", "Mercado abierto, aunque en contracción regulatoria.": "Open market, though in regulatory contraction.", "Capacidad instalada de ensamblaje · unidades / año": "Installed assembly capacity · units / year", "Bera · 5 líneas": "Bera · 5 lines", "Motos Toro · meta declarada": "Motos Toro · stated target", "Marcas Internacionales · Cuota Relativa": "International Brands · Relative Share", "Fuentes: Estudio de Mercado APEX (abr–may 2026) · AIFEM · objetivo Hero: 6% (año 3) · mercado base ~450,000 unidades/año": "Sources: APEX Market Study (Apr–May 2026) · AIFEM · Hero target: 6% (year 3) · base market ~450,000 units/year", "Marcas internacionales + objetivo Hero (rayado)": "International brands + Hero target (hatched)", "% del total": "% of total", "% del mercado": "% of market", "6% objetivo": "6% target", "Con 6% del mercado, Hero sería la mayor marca internacional del país: 1.5 a 2 veces Haojue.": "With 6% of the market, Hero would be the country's largest international brand: 1.5 to 2 times Haojue.", "Las internacionales conviven con marcas privadas locales (Bera, EK, Toro, AVA y otras) que concentran el resto del mercado.": "International brands coexist with local private-label brands (Bera, EK, Toro, AVA and others) that hold the rest of the market.", "Oportunidad de Entrada · Brecha Competitiva": "Entry Opportunity · Competitive Gap", "Fuentes: Estudio de Mercado APEX (mayo 2026) · AIFEM y prensa venezolana (oct–nov 2026)": "Sources: APEX Market Study (May 2026) · AIFEM and Venezuelan press (Oct–Nov 2026)", "Ninguna marca líder es un OEM genuino": "No leading brand is a genuine OEM", "Bera, EK, Toro, AVA y Escuda ensamblan CKD chino sin afiliación OEM y sin garantía respaldada por un fabricante global. Los únicos con OEM real (TVS y Bajaj) operan con 9 y ~6 puntos de venta. Hero entra como OEM #1 del mundo con la garantía más larga del mercado.": "Bera, EK, Toro, AVA and Escuda assemble Chinese CKD with no OEM affiliation and no warranty backed by a global manufacturer. The only ones with a real OEM (TVS and Bajaj) operate with 9 and ~6 points of sale. Hero enters as the #1 OEM in the world with the longest warranty in the market.", "TVS valida el modelo, pero la ruta se estrechó": "TVS validates the model, but the route narrowed", "Servisuministros JPG ensambla CKD en Anzoátegui bajo el régimen MEIV, así que la ruta existe. Pero el permiso COMEX, el arancel de 35% y las placas hoy frenan a todos los ensambladores, sobre todo a los que dependen de kits chinos en volumen. Un OEM con socio registrado y cumplimiento queda mejor posicionado.": "Servisuministros JPG assembles CKD in Anzoátegui under the MEIV regime, so the route exists. But the COMEX permit, the 35% tariff and license plates now hold back all assemblers, especially those that depend on Chinese kits in volume. An OEM with a registered partner and compliance is better positioned.", "El mercado se contrajo: manda el costo total": "The market contracted: total cost rules", "Las ventas cayeron 26% en 2026 porque la 125–150cc pasó de ~$950 a ~$1,300 (trabas aduaneras y arancel). El delivery sigue demandando motos, pero con menos tolerancia al precio: gana quien ofrece el menor costo total de propiedad, con garantía y repuestos.": "Sales fell 26% in 2026 because the basic 125–150cc went from ~$950 to ~$1,300 (customs delays and tariff). Delivery still demands motorcycles, but with less price tolerance: whoever offers the lowest total cost of ownership, with warranty and spare parts, wins.", "Marcas líderes vs. Hero MotoCorp (propuesto) · modelo de entrada": "Leading brands vs. Hero MotoCorp (proposed) · entry model", "Precio entrada (USD · abr–may 2026)": "Entry price (USD · Apr–May 2026)", "Puntos de venta": "Points of sale", "Garantía": "Warranty", "Respaldo OEM": "OEM backing", "Financiamiento": "Financing", "200+ · 22 estados": "200+ · 22 states", "12 m / 12,000 km": "12 mo / 12,000 km", "CKD chino genérico": "Generic Chinese CKD", "Propio": "In-house", "180+ · todos los estados": "180+ · all states", "2 años / 20,000 km": "2 years / 20,000 km", "100+ · ~20 estados": "100+ · ~20 states", "100+ · nacional": "100+ · nationwide", "1 año / 10,000 km": "1 year / 10,000 km", "Descentralizado": "Decentralized", "9 · 9 ciudades": "9 · 9 cities", "3 años / 36,000 km": "3 years / 36,000 km", "OEM real · India": "Real OEM · India", "Limitado": "Limited", "2 años / 24,000 km": "2 years / 24,000 km", "Hero MotoCorp (propuesto)": "Hero MotoCorp (proposed)", "Con arancel de 35%": "With 35% tariff", "~25 en el Año 1": "~25 in Year 1", "5 años": "5 years", "OEM #1 del mundo": "#1 OEM in the world", "Precios en USD efectivo verificados en dealers y publicaciones del mercado (abril–mayo 2026); desde entonces la 125–150cc básica subió a ~$1,300 (AIFEM, nov-2026). Verde = ventaja · rojo = debilidad.": "Prices in effective USD verified at dealers and market publications (April–May 2026); since then the basic 125–150cc rose to ~$1,300 (AIFEM, Nov-2026). Green = advantage · red = weakness.", "Regulación · Nuestra Posición": "Regulation · Our Position", "Desde 2025 el Estado ha introducido nuevas regulaciones que han hecho el mercado más lento, en torno a estándares mínimos de seguridad y calidad de las motos.": "Since 2025 the State has introduced new regulations that have slowed the market, around minimum safety and quality standards for motorcycles.", "Junto con un grupo de empresarios importantes y representantes de marcas en el país, en los últimos meses hemos impulsado un esfuerzo institucional para elevar ese mínimo: más seguridad, menor consumo de combustible y menos contaminación.": "Together with a group of leading entrepreneurs and brand representatives in the country, in recent months we have driven an institutional effort to raise that minimum: more safety, lower fuel consumption and less pollution.", "Un piso más alto también sube el precio de entrada del mercado: competir contra marcas locales más baratas deja de ser una desventaja.": "A higher floor also raises the market's entry price: competing against cheaper local brands stops being a disadvantage.", "Hero sobresaldrá sobre las demás marcas, junto con el financiamiento y la garantía que ofrecemos.": "Hero will stand out above the other brands, together with the financing and warranty we offer.", "Ricardo Montañez · Co-Presidente · participa activamente en este esfuerzo institucional": "Ricardo Montañez · Co-President · actively takes part in this institutional effort", "Arancel a motos desde ago–sep 2026 (antes 20%)": "Tariff on motorcycles since Aug–Sep 2026 (previously 20%)", "Tasa CKD con contenido nacional (previa; vigencia por confirmar)": "CKD rate with national content (previous; validity to be confirmed)", "IVA · exención CKD eliminada el 30-jun-2025": "VAT · CKD exemption eliminated on Jun 30, 2025", "Carga total sobre CIF si el 35% aplica a CKD (antes ~40%)": "Total burden on CIF if the 35% applies to CKD (previously ~40%)", "Las tres modalidades de importación": "The three import modalities", "Modalidad": "Modality", "Arancel": "Tariff", "IVA": "VAT", "Carga total": "Total burden", "Quién la usa": "Who uses it", "CBU · moto terminada": "CBU · finished motorcycle", "Bajaj (Grupo UMA) e importadores sin infraestructura de ensamblaje": "Bajaj (Grupo UMA) and importers without assembly infrastructure", "CKD vía MEIV · sin contenido nacional": "CKD via MEIV · no national content", "EK, TVS/JPG, Toro, Suzuki · ~15 ensambladores registrados": "EK, TVS/JPG, Toro, Suzuki · ~15 registered assemblers", "CKD vía MEIV · con contenido nacional": "CKD via MEIV · with national content", "Motos Toro (acuerdo nov-2025): el único calificado hoy": "Motos Toro (Nov-2025 agreement): the only one qualified today", "*Alcance del arancel de 35% sobre kits CKD y vigencia de la tasa de 16% por contenido nacional: por confirmar con el texto de la Gaceta. Cálculo APEX: arancel + IVA 16% sobre (CIF + arancel) + 1% SENIAT.": "*Scope of the 35% tariff on CKD kits and validity of the 16% rate for national content: to be confirmed against the Gazette text. APEX calculation: tariff + 16% VAT on (CIF + tariff) + 1% SENIAT.", "Homologación INTT": "INTT Homologation", "Aprobación de tipo por modelo: 3–6 meses y $5–15K por modelo. La documentación LATAM de Hero es reutilizable.": "Type approval per model: 3–6 months and $5–15K per model. Hero's LATAM documentation is reusable.", "COVENIN & emisiones": "COVENIN & emissions", "Equivalentes a normas ECE de fines de los 90 (Euro 1/2): sin ABS ni disco obligatorios. Hero, en Euro 4, cumple con holgura.": "Equivalent to late-90s ECE standards (Euro 1/2): no ABS or disc brakes required. Hero, at Euro 4, complies with room to spare.", "Placas & aduana": "Plates & customs", "La asignación de placas puede demorar la entrega de unidades por meses; en 2026 la nacionalización tardó más de 3 meses ($280 por día por contenedor).": "License plate assignment can delay unit delivery by months; in 2026 nationalization took over 3 months ($280 per day per container).", "Pagos & cambio": "Payments & exchange", "Contratos y cobros en USD; brecha BCV vs. paralelo de ~15–20%. IGTF de 3% en transacciones bancarias en USD.": "Contracts and collections in USD; BCV vs. parallel gap of ~15–20%. 3% IGTF on USD bank transactions.", "Volatilidad regulatoria.": "Regulatory volatility.", "El marco se modificó al menos 9 veces desde abril 2024 y en 2026 sumó arancel de 35%, permiso COMEX y alerta sanitaria por accidentes de moto. Las ventas de los ensambladores AIFEM cayeron 26% de enero a septiembre.": "The framework has changed at least 9 times since April 2024 and in 2026 added a 35% tariff, COMEX permit and a health alert over motorcycle accidents. AIFEM assembler sales fell 26% from January to September.", "Régimen MEIV · cómo se ensambla en Venezuela": "MEIV regime · how assembly works in Venezuela", "Constituir entidad legal en Venezuela": "Incorporate a legal entity in Venezuela", "Ante el MPPIPN: planta física, plan de producción y documentación técnica.": "Before the MPPIPN: physical plant, production plan and technical documentation.", "Régimen Legal 9 · permiso COMEX": "Legal Regime 9 · COMEX permit", "Requisito previo a la calificación MEIV (reforma dic-2025). Hoy es el principal cuello de botella: sus demoras detienen líneas de ensamblaje.": "Prerequisite for MEIV qualification (Dec-2025 reform). Today it is the main bottleneck: its delays stall assembly lines.", "Solicitud al MPPIPN": "Application to the MPPIPN", "Especificaciones y listas de partes por modelo; el MPPIPN emite el Oficio de Calificación.": "Specifications and parts lists per model; the MPPIPN issues the Qualification Notice.", "Autorización del SENIAT": "SENIAT authorization", "Autorización formal de importación bajo el régimen MEIV.": "Formal import authorization under the MEIV regime.", "Renovación anual": "Annual renewal", "Informes de cumplimiento, volúmenes de venta y origen de partes.": "Compliance reports, sales volumes and origin of parts.", "Nuevo ensamblador: 12–18 meses hasta la primera importación autorizada. Cada modelo nuevo requiere una solicitud nueva.": "New assembler: 12–18 months until the first authorized import. Each new model requires a new application.", "Atajo para APEX": "Shortcut for APEX", "Alianza con un ensamblador ya registrado (ensamblaje CKD por contrato).": "Alliance with an already-registered assembler (contract CKD assembly).", "APEX conserva los derechos de distribución y la relación con el OEM": "APEX keeps the distribution rights and the OEM relationship", "; el socio aporta el registro MEIV, la planta y un permiso COMEX al día. Antes de comprometer volumen hay que validar los plazos de COMEX del socio.": "; the partner contributes the MEIV registration, the plant and an up-to-date COMEX permit. Before committing volume, the partner's COMEX timelines must be validated.", "Parte 3 · Nuestra Propuesta": "Part 3 · Our Proposal", "Meta de Participación · Qué Esperan de Nosotros": "Market Share Target · What Is Expected of Us", "Expectativa de Hero MotoCorp · mercado base ~450,000 unidades/año (AIFEM)": "Hero MotoCorp expectation · base market ~450,000 units/year (AIFEM)", "Escenario 1": "Scenario 1", "retails / año": "retails / year", "750 / mes": "750 / month", "Hoy: nivel de Bajaj (~2%)": "Today: Bajaj level (~2%)", "Escenario 2": "Scenario 2", "1,500 / mes": "1,500 / month", "Hoy: nivel de Haojue / HJM (~3–4%)": "Today: Haojue / HJM level (~3–4%)", "Escenario 3": "Scenario 3", "2,250 / mes": "2,250 / month", "Hoy: por encima de Escuda (~5%)": "Today: above Escuda (~5%)", "motos al año por cada punto de participación": "motorcycles a year per share point", "25 → 65 puntos": "25 → 65 points", "para pasar de 2% a 6% al ritmo por punto de la competencia": "to go from 2% to 6% at the competition's rate per point", "9% en Colombia": "9% in Colombia", "cuota de Hero en 2025 (83,400 motos)": "Hero's share in 2025 (83,400 motorcycles)", "Mercado base de ~450,000 unidades/año, en línea con las ventas AIFEM 2025 (524,506) y el cierre estimado de 2026 (430,000–480,000). Participaciones actuales según el estudio de mercado APEX (mayo 2026).": "Base market of ~450,000 units/year, in line with 2025 AIFEM sales (524,506) and the estimated 2026 close (430,000–480,000). Current shares per the APEX market study (May 2026).", "Benchmark · Puntos de Venta vs. Participación": "Benchmark · Points of Sale vs. Share", "Fuentes: Estudio de Mercado APEX (mayo 2026) · cuotas AIFEM · mercado base ~450,000 unidades": "Sources: APEX Market Study (May 2026) · AIFEM shares · base market ~450,000 units", "Cuota": "Share", "Motos/mes por punto": "Motorcycles/month per point", "limitada": "limited", "n/d": "n/a", "Ruta propuesta para Hero": "Proposed path for Hero", "Hero · Año 1": "Hero · Year 1", "Hero · Año 2": "Hero · Year 2", "Hero · Año 3": "Hero · Year 3", "Composición de la red Hero": "Hero network composition", "Propias": "Own stores", "2 marcas": "2 brands", "Multimarca": "Multi-brand", "Año 1": "Year 1", "25 puntos": "25 points", "Año 2": "Year 2", "45 puntos": "45 points", "Año 3": "Year 3", "65 puntos": "65 points", "Portafolio Propuesto · Hero vs. la Competencia": "Proposed Portfolio · Hero vs. the Competition", "Fuentes: Estudio de Mercado APEX (abr–may 2026) · Hero MotoCorp · TVS Motor · AIFEM": "Sources: APEX Market Study (Apr–May 2026) · Hero MotoCorp · TVS Motor · AIFEM", "propuesto": "proposed", "150 cc · doble propósito · nueva, lista en 2–3 meses": "150 cc · dual-purpose · new, ready in 2–3 months", "150 cc · trabajo y versión premium": "150 cc · work and premium version", "160 cc · naked urbana": "160 cc · urban naked", "250 cc · premium · margen de marca": "250 cc · premium · brand margin", "* Equivalente más cercano disponible; por validar.": "* Closest available equivalent; to be validated.", "El arancel de 35% define el valor de transferencia.": "The 35% tariff sets the transfer value.", "La referencia local en 150 cc ronda ~$1,300 al público. Para llegar ahí, el valor de transferencia (kit CKD / unidad) que Hero fije debe quedar en torno a precio objetivo ÷ 1.35. Pendiente: precios Hero por modelo y precios de TVS y Yamaha en Venezuela.": "The local 150 cc reference runs ~$1,300 at retail. To get there, the transfer value (CKD kit / unit) Hero sets should land around target price ÷ 1.35. Pending: Hero prices per model and TVS and Yamaha prices in Venezuela.", "Por Qué Estos 4 Modelos": "Why These 4 Models", "Fuentes: Estudio de Mercado APEX · Hero Colombia · AIFEM": "Sources: APEX Market Study · Hero Colombia · AIFEM", "El 150 cc es donde se vende": "150 cc is where sales happen", "Bera compite en 150 cc entre $1,070 y $1,120, y Honda, Yamaha y TVS fijan la referencia. Eco 150 y Hunk 160R van de frente.": "Bera competes in 150 cc between $1,070 and $1,120, and Honda, Yamaha and TVS set the benchmark. Eco 150 and Hunk 160R go head to head.", "Cubre trabajo, ciudad y aventura": "Covers work, city and adventure", "Eco 150 para trabajo, Hunk 160R para ciudad, Xpulse 150 para doble propósito y Hunk 250 como premium que aporta rentabilidad.": "Eco 150 for work, Hunk 160R for the city, Xpulse 150 for dual-purpose and Hunk 250 as a premium that adds profitability.", "Prima moderada, sostenida por la garantía": "Moderate premium, backed by the warranty", "En Colombia Hero cobra 0–49% más que Bera. Aquí, 5 años de garantía justifica la diferencia.": "In Colombia Hero charges 0–49% more than Bera. Here, a 5-year warranty justifies the difference.", "Novedad desde el primer año": "Novelty from year one", "Xpulse 150 llega en 2–3 meses, a tiempo para el lanzamiento. Con 4 modelos la homologación cuesta $5–15 mil cada uno.": "Xpulse 150 arrives in 2–3 months, in time for the launch. With 4 models, homologation costs $5–15K each.", "Mezcla de ventas esperada": "Expected sales mix", "Costo de homologación · total": "Homologation cost · total", "4 modelos": "4 models", "10 modelos": "10 models", "Parte 3 · Estrategia": "Part 3 · Strategy", "Mercadeo & Distribución": "Marketing & Distribution", "Garantía líder · red por segmentos · financiamiento desde el día 1": "Leading warranty · network by segment · financing from day 1", "01 · Garantía": "01 · Warranty", "La garantía más larga del mercado": "The longest warranty in the market", "Meses de garantía": "Warranty months", "02 · Financiamiento": "02 · Financing", "No dependemos de terceros": "We don't depend on third parties", "Financiamiento propio y un brazo de vanguardia, con la última tecnología y la flexibilidad para diseñar crédito a la medida de la marca Hero.": "Own financing and a cutting-edge arm, with the latest technology and the flexibility to design credit tailored to the Hero brand.", "Partners institucionales con quienes hemos trabajado toda la vida y con todas las marcas que hemos representado, para ejecutar la tarjeta Hero y otras estrategias de crédito e impulso de la marca.": "Institutional partners we have worked with for a lifetime and with all the brands we have represented, to execute the Hero card and other credit and brand-boosting strategies.", "03 · Red APEX": "03 · APEX Network", "Bancos e institucionales": "Banks and institutions", "Inversionistas calificados": "Qualified investors", "Operadores retail": "Retail operators", "Regulación y gobierno": "Regulation and government", "04 · Posicionamiento": "04 · Positioning", "Japonés": "Japanese", "Premium · caro": "Premium · expensive", "Calidad OEM · precio accesible · 5 años": "OEM quality · accessible price · 5 years", "Chino genérico": "Generic Chinese", "Barato · garantía de 1 año": "Cheap · 1-year warranty", "Financiamiento · Hero Plan y Hero Card": "Financing · Hero Plan and Hero Card", "PORTAL DE CLIENTES": "CUSTOMER PORTAL", "SU FINANCIAMIENTO": "YOUR FINANCING", "5 de 12 cuotas · $118 al mes · próxima 15 ene": "5 of 12 payments · $118 a month · next Jan 15", "PAGOS HECHOS": "PAYMENTS MADE", "15 ago 2026": "Aug 15, 2026", "15 sep 2026": "Sep 15, 2026", "15 oct 2026": "Oct 15, 2026", "15 nov 2026": "Nov 15, 2026", "15 dic 2026": "Dec 15, 2026", "Garantía Hero · 5 años · Estado: Al día": "Hero Warranty · 5 years · Status: Current", "Pagar cuota": "Make payment", "Financiamiento 100% digital, con condiciones preferenciales bajo la marca Hero, capitalizado y manejado con la infraestructura de Avanza.": "100% digital financing, with preferential terms under the Hero brand, capitalized and managed with Avanza's infrastructure.", "Banca & fondos aliados": "Partner banks & funds", "Banco Universal": "Universal Bank", "TITULAR": "CARDHOLDER", "Tarjeta de crédito con marca Hero, emitida con nuestros aliados institucionales: beneficios en compras Hero y visibilidad de marca en todas partes.": "Hero-branded credit card, issued with our institutional partners: benefits on Hero purchases and brand visibility everywhere.", "Ningún otro socio reúne todo esto.": "No other partner brings all of this together.", "Un": "A", "brazo de financiamiento": "financing arm", "propio, innovador, flexible, fuerte y dedicado a impulsar la marca con un carácter cercano a exclusivo. Una": "of our own: innovative, flexible, strong and dedicated to boosting the brand with a near-exclusive character. A", "red de empresarios": "network of entrepreneurs", "reconocidos lista para ejecutar y hacer crecer el mandato con total facilidad y escala. Conocimiento profundo de la": "of recognized standing, ready to execute and grow the mandate with total ease and scale. Deep knowledge of", "regulación y de los interiores de las instituciones de gobierno y aduana": "regulation and the inner workings of government and customs institutions", ". Relaciones de toda la vida con": ". Lifelong relationships with", "bancos e instituciones": "banks and institutions", ". Y sobre todo eso, más de 50 años de trayectoria con mandatos OEM de primer nivel. No traemos solo experiencia: traemos la": ". And on top of that, more than 50 years of track record with top-tier OEM mandates. We don't just bring experience: we bring the", "infraestructura completa": "complete infrastructure", "para ejecutar.": "to execute.", "Grupo APEX Americas · Confidencial · Junio 2026": "Grupo APEX Americas · Confidential · June 2026", "← Anterior": "← Previous", "Siguiente →": "Next →", "Contraseña de acceso": "Access password", "Mostrar/ocultar": "Show/hide"};var lang='es';
+try{lang=localStorage.getItem('apex-lang')||'es';}catch(e){}
+function walk(root,en){
+  var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode&&n.parentNode.nodeName;return(p==='SCRIPT'||p==='STYLE'||p==='TITLE')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}});
+  var n,list=[];while((n=w.nextNode()))list.push(n);
+  list.forEach(function(n){
+    if(en){
+      if(n.__es===undefined){var k=n.data.replace(/\s+/g,' ').trim();if(D.hasOwnProperty(k)){n.__es=n.data;var m=n.data.match(/^(\s*)[\s\S]*?(\s*)$/);n.data=m[1]+D[k]+m[2];}}
+    }else if(n.__es!==undefined){n.data=n.__es;delete n.__es;}
+  });
+  document.querySelectorAll('[placeholder],[title],[alt]').forEach(function(el){
+    ['placeholder','title','alt'].forEach(function(a){
+      if(!el.hasAttribute(a))return;var k='__es_'+a;
+      if(en){var v=el.getAttribute(a);if(el[k]===undefined&&D.hasOwnProperty(v)){el[k]=v;el.setAttribute(a,D[v]);}}
+      else if(el[k]!==undefined){el.setAttribute(a,el[k]);delete el[k];}
+    });
+  });
+}
+function apply(){walk(document.body,lang==='en');document.documentElement.lang=lang;var b=document.getElementById('lang-btn');b.innerHTML=lang==='en'?'<b>EN</b> | ES':'<b>ES</b> | EN';}
+document.getElementById('lang-btn').addEventListener('click',function(e){e.stopPropagation();lang=lang==='en'?'es':'en';try{localStorage.setItem('apex-lang',lang);}catch(x){}apply();});
+window.setLang=function(l){lang=l;apply();};
+apply();
+})();
+</script>
+</body>
+</html>
